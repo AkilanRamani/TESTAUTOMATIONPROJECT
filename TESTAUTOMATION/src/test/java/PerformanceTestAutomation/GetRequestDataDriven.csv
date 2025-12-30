@@ -1,0 +1,3 @@
+URL,REQUESTTYPE
+http://10.63.39.201:8181/RayMedi_HQ/rest/outletmaster/outlets,GET
+http://10.63.39.201:8181/RayMedi_HQ/rest/itemmaster/bulkupdate/getsupplier,GET

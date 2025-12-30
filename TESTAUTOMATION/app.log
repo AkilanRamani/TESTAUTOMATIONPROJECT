@@ -1,0 +1,60 @@
+2024-08-24 13:16:34,615 DEBUG JDBCAutomation.RestAssuredPostRequest [main] Hello from Log4j 2
+2024-08-24 13:16:34,679 DEBUG JDBCAutomation.RestAssuredPostRequest [main] This is a Debug Message!
+2024-08-24 13:16:34,679 INFO JDBCAutomation.RestAssuredPostRequest [main] This is an Info Message!
+2024-08-24 13:16:34,680 ERROR JDBCAutomation.RestAssuredPostRequest [main] Error Occured
+java.lang.ArithmeticException: / by zero
+	at JDBCAutomation.RestAssuredPostRequest.test21777(RestAssuredPostRequest.java:116) [test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) [?:?]
+	at org.testng.TestRunner.privateRun(TestRunner.java:794) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestRunner.run(TestRunner.java:596) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.runSuites(TestNG.java:1063) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.TestNG.run(TestNG.java:1031) [org.testng_7.4.0.r202105021533.jar:7.4.0]
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251) [testng-remote.jar:?]
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77) [testng-remote.jar:?]
+Aug 24, 2024 2:09:08 PM JDBCAutomation.LoggerSetup RestAssuredLoggerExample
+INFO: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:09:08 PM JDBCAutomation.LoggerSetup RestAssuredLoggerExample
+INFO: Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:09:08 PM JDBCAutomation.LoggerSetup RestAssuredLoggerExample
+INFO: Request Body: {
+    "productType": "1",
+    "type": "S",
+    "base": "0",
+    "groupCode": "",
+    "bulkType": "",
+    "spBasedOn": "0",
+    "applyFor": "0",
+    "refOutlet": "",
+    "refArea": "",
+    "catCode": "",
+    "catValueCode": "",
+    "itemCode": "3",
+    "isChildItems": "false",
+    "hstock": "false",
+    "catName": ""
+}
+Aug 24, 2024 2:09:08 PM JDBCAutomation.LoggerSetup RestAssuredLoggerExample
+INFO: Response Status Code: 200
+Aug 24, 2024 2:09:08 PM JDBCAutomation.LoggerSetup RestAssuredLoggerExample
+INFO: Response Body: {"status":"success","message":"Change Selling Data Fetched successfully","data":{"outlets":"102,101","csListItem":[{"itemCode":"3","itemName":"CHOCOLATE ITEM 100","oldMRP":"400","newMRP":"400","oldSP":"400","newSP":"0.0","compId":"","purchasePrice":"200","batchNum":"NA","eanCode":"","newMinSP":"0","newMinSPCC":"0","additionalAmt":"","changeId":"0","subValueMRP":0.0,"subValueSP":0.0}],"parentItemList":[],"allowLessSp":false}}

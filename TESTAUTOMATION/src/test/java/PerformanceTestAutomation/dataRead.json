@@ -1,0 +1,24 @@
+{
+    "screenCode": "flatOffer",
+    "screenName": "Flat Offer",
+    "filterMaxHistory": 10,
+    "replaceIfExists": true,
+    "filterInfo": [
+        {
+            "filterValue": "1N60000011",
+            "filterValueDescription": "AAKASH KUMAR",
+            "filterName": "Supplier",
+            "filterCode": "supplier"
+        },
+        {
+            "filterValue": [
+                54
+            ],
+            "filterValueDescription": [
+                "CHOCOLATE ITEM 151"
+            ],
+            "filterName": "Items",
+            "filterCode": "items"
+        }
+    ]
+}

@@ -1,0 +1,279 @@
+13:47:33.026 INFO  [main] LoggerSetup - Starting the REST Assured POST request
+13:47:33.064 INFO  [main] LoggerSetup - Read line: {
+13:47:33.065 INFO  [main] LoggerSetup - Read line:     "itemSelection": "All",
+13:47:33.066 INFO  [main] LoggerSetup - Read line:     "poNo": 0,
+13:47:33.067 INFO  [main] LoggerSetup - Read line:     "distCode": "1N60000205",
+13:47:33.067 INFO  [main] LoggerSetup - Read line:     "isDC": "",
+13:47:33.068 INFO  [main] LoggerSetup - Read line:     "isCST": "",
+13:47:33.069 INFO  [main] LoggerSetup - Read line:     "purType": "VAT",
+13:47:33.070 INFO  [main] LoggerSetup - Read line:     "isGST": "",
+13:47:33.072 INFO  [main] LoggerSetup - Read line:     "cstTax": "0",
+13:47:33.072 INFO  [main] LoggerSetup - Read line:     "category": "0",
+13:47:33.073 INFO  [main] LoggerSetup - Read line:     "outletId": 101,
+13:47:33.073 INFO  [main] LoggerSetup - Read line:     "searchItemParam": "",
+13:47:33.074 INFO  [main] LoggerSetup - Read line:     "itemType": 0
+13:47:33.074 INFO  [main] LoggerSetup - Read line: }
+13:48:31.954 INFO  [main] LoggerSetup - http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:48:31.969 INFO  [main] LoggerSetup - Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:48:31.969 INFO  [main] LoggerSetup - Request Body: {
+    "itemSelection": "All",
+    "poNo": 0,
+    "distCode": "1N60000205",
+    "isDC": "",
+    "isCST": "",
+    "purType": "VAT",
+    "isGST": "",
+    "cstTax": "0",
+    "category": "0",
+    "outletId": 101,
+    "searchItemParam": "",
+    "itemType": 0
+}
+
+13:48:31.970 INFO  [main] LoggerSetup - Response Status Code: 200
+13:48:31.970 INFO  [main] LoggerSetup - Response Body: {"status":"success","message":"Purchase Entry items fetched successfully","data":{"purchaseEntryItemsList":[],"calcExtraCess":false,"itemAvailable":false}}
+13:50:58.880 INFO  [main] LoggerSetup - Starting the REST Assured POST request
+13:50:58.893 INFO  [main] LoggerSetup - Read line: {
+13:50:58.894 INFO  [main] LoggerSetup - Read line:     "itemSelection": "All",
+13:50:58.895 INFO  [main] LoggerSetup - Read line:     "poNo": 0,
+13:50:58.895 INFO  [main] LoggerSetup - Read line:     "distCode": "1N60000205",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "isDC": "",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "isCST": "",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "purType": "VAT",
+13:50:58.897 INFO  [main] LoggerSetup - Read line:     "isGST": "",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "cstTax": "0",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "category": "0",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "outletId": 101,
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "searchItemParam": "",
+13:50:58.899 INFO  [main] LoggerSetup - Read line:     "itemType": 0
+13:50:58.899 INFO  [main] LoggerSetup - Read line: }
+13:51:00.581 INFO  [main] LoggerSetup - http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:51:00.593 INFO  [main] LoggerSetup - Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:51:00.594 INFO  [main] LoggerSetup - Request Body: {
+    "itemSelection": "All",
+    "poNo": 0,
+    "distCode": "1N60000205",
+    "isDC": "",
+    "isCST": "",
+    "purType": "VAT",
+    "isGST": "",
+    "cstTax": "0",
+    "category": "0",
+    "outletId": 101,
+    "searchItemParam": "",
+    "itemType": 0
+}
+
+13:51:00.594 INFO  [main] LoggerSetup - Response Status Code: 200
+13:51:00.595 INFO  [main] LoggerSetup - Response Body: {"status":"success","message":"Purchase Entry items fetched successfully","data":{"purchaseEntryItemsList":[],"calcExtraCess":false,"itemAvailable":false}}
+17:03:56.133 DEBUG [main] logging - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+17:03:56.151 INFO  [main] Version - HV000001: Hibernate Validator 9.0.0.Beta3
+17:03:56.162 DEBUG [main] ValidationXmlParser - Trying to load META-INF/validation.xml for XML based Validator configuration.
+17:03:56.165 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via TCCL
+17:03:56.166 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+17:03:56.166 DEBUG [main] ValidationXmlParser - No META-INF/validation.xml found. Using annotation based configuration only.
+17:03:56.175 DEBUG [main] TraversableResolvers - Cannot find jakarta.persistence.Persistence on classpath. Assuming non Jakarta Persistence environment. All properties will per default be traversable.
+17:03:56.230 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+jakarta.el.ELException: Provider com.sun.el.ExpressionFactoryImpl not found
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:61) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.FactoryFinder.find(FactoryFinder.java:125) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:170) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+Caused by: java.lang.ClassNotFoundException: com.sun.el.ExpressionFactoryImpl
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[?:?]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520) ~[?:?]
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:43) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	... 14 more
+17:03:56.245 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+jakarta.el.ELException: Provider com.sun.el.ExpressionFactoryImpl not found
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:61) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.FactoryFinder.find(FactoryFinder.java:125) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:183) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+Caused by: java.lang.ClassNotFoundException: com.sun.el.ExpressionFactoryImpl
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[?:?]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520) ~[?:?]
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:43) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	... 14 more
+17:03:56.248 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+jakarta.el.ELException: Provider com.sun.el.ExpressionFactoryImpl not found
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:61) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.FactoryFinder.find(FactoryFinder.java:125) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:192) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+Caused by: java.lang.ClassNotFoundException: com.sun.el.ExpressionFactoryImpl
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[?:?]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[?:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520) ~[?:?]
+	at jakarta.el.FactoryFinder.newInstance(FactoryFinder.java:43) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	... 14 more
+17:08:34.093 DEBUG [main] logging - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+17:08:34.098 INFO  [main] Version - HV000001: Hibernate Validator 9.0.0.Beta3
+17:08:34.121 DEBUG [main] ValidationXmlParser - Trying to load META-INF/validation.xml for XML based Validator configuration.
+17:08:34.123 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via TCCL
+17:08:34.124 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+17:08:34.125 DEBUG [main] ValidationXmlParser - No META-INF/validation.xml found. Using annotation based configuration only.
+17:08:34.135 DEBUG [main] TraversableResolvers - Cannot find jakarta.persistence.Persistence on classpath. Assuming non Jakarta Persistence environment. All properties will per default be traversable.
+17:08:34.192 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:170) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:08:34.201 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:183) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:08:34.203 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:192) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:08:34.205 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:201) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:16:44.438 DEBUG [main] logging - Logging Provider: org.jboss.logging.Log4j2LoggerProvider
+17:16:44.444 INFO  [main] Version - HV000001: Hibernate Validator 9.0.0.Beta3
+17:16:44.454 DEBUG [main] ValidationXmlParser - Trying to load META-INF/validation.xml for XML based Validator configuration.
+17:16:44.457 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via TCCL
+17:16:44.458 DEBUG [main] ResourceLoaderHelper - Trying to load META-INF/validation.xml via Hibernate Validator's class loader
+17:16:44.459 DEBUG [main] ValidationXmlParser - No META-INF/validation.xml found. Using annotation based configuration only.
+17:16:44.472 DEBUG [main] TraversableResolvers - Found jakarta.persistence.Persistence on classpath containing 'getPersistenceUtil'. Assuming Jakarta Persistence environment. Trying to instantiate Jakarta Persistence aware TraversableResolver
+17:16:44.474 DEBUG [main] TraversableResolvers - Instantiated Jakarta Persistence aware TraversableResolver of type org.hibernate.validator.internal.engine.resolver.JPATraversableResolver.
+17:16:44.532 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:170) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:16:44.558 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:183) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:16:44.563 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:192) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]
+17:16:44.569 DEBUG [main] ResourceBundleMessageInterpolator - Failed to load expression factory via classloader jdk.internal.loader.ClassLoaders$AppClassLoader@659e0bfd
+java.lang.ClassCastException: class com.sun.el.ExpressionFactoryImpl cannot be cast to class jakarta.el.ExpressionFactory (com.sun.el.ExpressionFactoryImpl and jakarta.el.ExpressionFactory are in unnamed module of loader 'app')
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:138) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at jakarta.el.ExpressionFactory.newInstance(ExpressionFactory.java:108) ~[jakarta.el-api-6.0.1.jar:6.0.1]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.canLoadExpressionFactory(ResourceBundleMessageInterpolator.java:225) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.buildExpressionFactory(ResourceBundleMessageInterpolator.java:201) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.messageinterpolation.ResourceBundleMessageInterpolator.<init>(ResourceBundleMessageInterpolator.java:94) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolator(AbstractConfigurationImpl.java:583) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getDefaultMessageInterpolatorConfiguredWithClassLoader(AbstractConfigurationImpl.java:842) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.getMessageInterpolator(AbstractConfigurationImpl.java:489) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.ValidatorFactoryImpl.<init>(ValidatorFactoryImpl.java:158) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.HibernateValidator.buildValidatorFactory(HibernateValidator.java:38) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at org.hibernate.validator.internal.engine.AbstractConfigurationImpl.buildValidatorFactory(AbstractConfigurationImpl.java:457) [hibernate-validator-9.0.0.Beta3.jar:9.0.0.Beta3]
+	at jakarta.validation.Validation.buildDefaultValidatorFactory(Validation.java:103) [jakarta.validation-api-3.1.0.jar:?]
+	at objectMapperJackson.ValidationTest.main(ValidationTest.java:35) [test-classes/:?]

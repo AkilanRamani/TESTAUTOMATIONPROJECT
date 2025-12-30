@@ -1,0 +1,136 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Welcome8",
+    "definitions": {
+        "Welcome8": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/Data"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "message": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "data",
+                "message",
+                "status"
+            ],
+            "title": "Welcome8"
+        },
+        "Data": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "outlets": {
+                    "type": "string"
+                },
+                "csListItem": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/CSListItem"
+                    }
+                },
+                "parentItemList": {
+                    "type": "array",
+                    "items": {}
+                },
+                "allowLessSp": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "allowLessSp",
+                "csListItem",
+                "outlets",
+                "parentItemList"
+            ],
+            "title": "Data"
+        },
+        "CSListItem": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "itemCode": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "itemName": {
+                    "type": "string"
+                },
+                "oldMRP": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "newMRP": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "oldSP": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "newSP": {
+                    "type": "string"
+                },
+                "compId": {
+                    "type": "string"
+                },
+                "purchasePrice": {
+                    "type": "string"
+                },
+                "batchNum": {
+                    "type": "string"
+                },
+                "eanCode": {
+                    "type": "string"
+                },
+                "newMinSP": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "newMinSPCC": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "additionalAmt": {
+                    "type": "string"
+                },
+                "changeId": {
+                    "type": "string",
+                    "format": "integer"
+                },
+                "subValueMRP": {
+                    "type": "number"
+                },
+                "subValueSP": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "additionalAmt",
+                "batchNum",
+                "changeId",
+                "compId",
+                "eanCode",
+                "itemCode",
+                "itemName",
+                "newMRP",
+                "newMinSP",
+                "newMinSPCC",
+                "newSP",
+                "oldMRP",
+                "oldSP",
+                "purchasePrice",
+                "subValueMRP",
+                "subValueSP"
+            ],
+            "title": "CSListItem"
+        }
+    }
+}

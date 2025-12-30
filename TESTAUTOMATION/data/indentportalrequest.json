@@ -1,0 +1,14 @@
+{
+    "dcId": 101,
+    "outletId": 102,
+    "items": [
+        {
+            "itemCode": 3,
+            "qty": 1
+        },
+        {
+            "itemCode": 4,
+            "qty": 1
+        }
+    ]
+}

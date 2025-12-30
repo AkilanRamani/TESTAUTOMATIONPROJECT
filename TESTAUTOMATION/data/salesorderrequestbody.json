@@ -1,0 +1,42 @@
+{
+    "outletId": "102",
+    "custCode": "125",
+    "cid": "102N280",
+    "customerName": "DHEVA SUP CUSTOMER",
+    "shippingAddress1": ".",
+    "shippingAddress2": ".#.",
+    "shippingPlace": ".",
+    "landMark": ".",
+    "shippingState": ".",
+    "shippingCountry": "",
+    "customerPhone": ".",
+    "customerMobile": "8765438765",
+    "isExempt": "0",
+    "noOfItems": 1,
+    "totalAmount": 1488.96,
+    "grossAmount": 1584,
+    "totalTaxAmount": 7.41,
+    "deliveryDate": "2024-08-29",
+    "orderType": "Gross Sales",
+    "orderRemarks": "",
+    "orderItems": [
+        {
+            "rowNo": 1,
+            "itemId": "171",
+            "batch": "",
+            "quantity": "12",
+            "taxPercentage": "5",
+            "taxAmount": 7.41,
+            "itemAmount": 1584,
+            "itemRate": "132",
+            "itemNetAmount": 1488.96,
+            "discountPercentage": "6",
+            "discountAmt": 95.04,
+            "unitPrice": 0,
+            "packCode": "",
+            "convCode": "6",
+            "convType": "SSDD",
+            "convUnit": "10"
+        }
+    ]
+}

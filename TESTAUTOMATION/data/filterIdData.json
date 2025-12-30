@@ -1,0 +1,13 @@
+{
+    "defaultOfferOn": "Quantity",
+    "defaultOfferCondition": "Equal To",
+    "defaultOfferValueFrom": 0,
+    "defaultOfferValueTo": 0,
+    "defaultOfferValue": 0,
+    "defaultOfferApplyTo": "All Items",
+    "defaultOfferApplyToValue": 0,
+    "batchWiseOffer": 0,
+    "itemUomWiseOffer": 0,
+    "distributorId": "1N60000005",
+    "allItems": "false"
+}

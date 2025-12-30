@@ -1,0 +1,29 @@
+{
+    "data" : {
+      "outlets" : "6,4,5,7",
+      "csListItem" : [ {
+        "itemCode" : "29",
+        "itemName" : "AAVIN CURD 1 LTRS",
+        "oldMRP" : "81",
+        "newMRP" : "81",
+        "oldSP" : "81",
+        "newSP" : "0.0",
+        "compId" : "",
+        "purchasePrice" : "59.9853",
+        "batchNum" : "NA",
+        "eanCode" : "",
+        "newMinSP" : "0",
+        "newMinSPCC" : "0",
+        "additionalAmt" : "",
+        "changeId" : "0",
+        "subValueMRP" : 0.0,
+        "subValueSP" : 0.0
+      } ],
+      "parentItemList" : [],
+      "allowLessSp" : false
+    },
+    "status" : "success",
+    "message" : "Change Selling Data Fetched successfully"
+  }
+  
+  

@@ -1,0 +1,23 @@
+{
+    "productType": "K",
+    "productName": "CHOCOLATE ITEM 153",
+    "productQty": "1",
+    "mappingStatus": 0,
+    "basicCost": "0",
+    "sellingPrice": "0",
+    "mpCode": "1",
+    "mpItemCode": "56",
+    "mainItems": [
+        {
+            "itemName": "APR16",
+            "itemCode": "98",
+            "actualItemQty": "360",
+            "conversionType": "GM",
+            "conversionUnit": "12",
+            "itemQty": "50",
+            "hqConvCode": "2"
+        }
+    ],
+    "replacementItems": [],
+    "addOnItems": []
+}

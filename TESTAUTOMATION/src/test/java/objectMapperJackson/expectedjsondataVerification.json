@@ -1,0 +1,144 @@
+{
+    "status": "success",
+    "message": "GST details fetched successfully",
+    "data": [
+        {
+            "gst": 0.0,
+            "taxDesc": "GST 0% Tax",
+            "sc": 0.0,
+            "taxCode": "5001"
+        },
+        {
+            "gst": 0.0,
+            "taxDesc": "GST Exempted Tax",
+            "sc": 0.0,
+            "taxCode": "5002"
+        },
+        {
+            "gst": 5.0,
+            "taxDesc": "GST 5%",
+            "sc": 0.0,
+            "taxCode": "5003"
+        },
+        {
+            "gst": 12.0,
+            "taxDesc": "GST 12%",
+            "sc": 0.0,
+            "taxCode": "5004"
+        },
+        {
+            "gst": 18.0,
+            "taxDesc": "GST 18%",
+            "sc": 0.0,
+            "taxCode": "5005"
+        },
+        {
+            "gst": 28.0,
+            "taxDesc": "GST 28%",
+            "sc": 0.0,
+            "taxCode": "5006"
+        },
+        {
+            "gst": 40.0,
+            "taxDesc": "GST 28%+Cess 12%",
+            "sc": 0.0,
+            "taxCode": "5007"
+        },
+        {
+            "gst": 43.0,
+            "taxDesc": "GST 28%+Cess 15%",
+            "sc": 0.0,
+            "taxCode": "5008"
+        },
+        {
+            "gst": 3.0,
+            "taxDesc": "GST 3%",
+            "sc": 0.0,
+            "taxCode": "5009"
+        },
+        {
+            "gst": 33.0,
+            "taxDesc": "GST 28%+Cess 5%",
+            "sc": 0.0,
+            "taxCode": "5010"
+        },
+        {
+            "gst": 99.0,
+            "taxDesc": "GST 28%+Cess 71%",
+            "sc": 0.0,
+            "taxCode": "5011"
+        },
+        {
+            "gst": 188.0,
+            "taxDesc": "GST 28%+Cess 160%",
+            "sc": 0.0,
+            "taxCode": "5012"
+        },
+        {
+            "gst": 93.0,
+            "taxDesc": "GST 28%+Cess 65%",
+            "sc": 0.0,
+            "taxCode": "5013"
+        },
+        {
+            "gst": 124.0,
+            "taxDesc": "GST 28%+Cess 96%",
+            "sc": 0.0,
+            "taxCode": "5014"
+        },
+        {
+            "gst": 64.0,
+            "taxDesc": "GST 28%+Cess 36%",
+            "sc": 0.0,
+            "taxCode": "5015"
+        },
+        {
+            "gst": 88.0,
+            "taxDesc": "GST 28%+Cess 60%",
+            "sc": 0.0,
+            "taxCode": "5016"
+        },
+        {
+            "gst": 100.0,
+            "taxDesc": "GST 28%+Cess 72%",
+            "sc": 0.0,
+            "taxCode": "5017"
+        },
+        {
+            "gst": 0.1,
+            "taxDesc": "GST 0.1%",
+            "sc": 0.0,
+            "taxCode": "5018"
+        },
+        {
+            "gst": 48.0,
+            "taxDesc": "GST 28%+Cess 20%",
+            "sc": 0.0,
+            "taxCode": "5019"
+        },
+        {
+            "gst": 0.25,
+            "taxDesc": "GST 0.25%",
+            "sc": 0.0,
+            "taxCode": "5020"
+        },
+        {
+            "gst": 45.0,
+            "taxDesc": "GST 28%+Cess 17%",
+            "sc": 0.0,
+            "taxCode": "5021"
+        },
+        {
+            "gst": 49.0,
+            "taxDesc": "GST 28%+Cess 21%",
+            "sc": 0.0,
+            "taxCode": "5022"
+        },
+        {
+            "gst": 1.5,
+            "taxDesc": "GST 1.5%",
+            "sc": 0.0,
+            "taxCode": "5023"
+        }
+    ]
+}

@@ -1,0 +1,271 @@
+[
+    {
+        "orderNo": 1,
+        "columnName": "slNo",
+        "columnCaption": "Sl No",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 2,
+        "columnName": "code",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 3,
+        "columnName": "itemCode",
+        "columnCaption": "Code",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 4,
+        "columnName": "itemName",
+        "columnCaption": "Name",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "dropdown",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 5,
+        "columnName": "uomQty",
+        "columnCaption": "Quantity",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "999999999",
+        "type": "number",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 6,
+        "columnName": "uomType",
+        "columnCaption": "UOM",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "dropdown",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 7,
+        "columnName": "orderQty",
+        "columnCaption": "No of Unit",
+        "isEnable": true,
+        "isEdit": false,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 8,
+        "columnName": "freeQty",
+        "columnCaption": "Free Qty",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "999999999",
+        "type": "number",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 9,
+        "columnName": "costPrice",
+        "columnCaption": "Cost",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "999999999",
+        "type": "number",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 10,
+        "columnName": "sellingPrice",
+        "columnCaption": "Selling",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "999999999",
+        "type": "number",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 11,
+        "columnName": "mrp",
+        "columnCaption": "MRP",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "999999999",
+        "type": "number",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 12,
+        "columnName": "purchaseDiscPerc",
+        "columnCaption": "Disc %",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "100",
+        "type": "number",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 13,
+        "columnName": "purchaseDiscAmount",
+        "columnCaption": "Disc. Amt",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 14,
+        "columnName": "tax",
+        "columnCaption": "Tax %",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "dropdown",
+        "isReadOnly": true
+    },
+    {
+        "orderNo": 15,
+        "columnName": "taxAmount",
+        "columnCaption": "Tax Amt",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 16,
+        "columnName": "amount",
+        "columnCaption": "Amt",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 17,
+        "columnName": "netCost",
+        "columnCaption": "Net Cost",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 18,
+        "columnName": "margin",
+        "columnCaption": "G.Margin%",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 19,
+        "columnName": "cashDiscPerc",
+        "columnCaption": "Cash Disc. %",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 20,
+        "columnName": "cashDiscAmount",
+        "columnCaption": "Cash Disc. Amt",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 21,
+        "columnName": "cpFreightCharge",
+        "columnCaption": "Freight Amt",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 23,
+        "columnName": "profit",
+        "columnCaption": "Profit%",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 28,
+        "columnName": "cessAmount",
+        "columnCaption": "CESS Amt",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 29,
+        "columnName": "cessPerc",
+        "columnCaption": "CESS %",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 34,
+        "columnName": "extraCessAmount",
+        "columnCaption": "Extra Cess",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 37,
+        "columnName": "packAmount",
+        "columnCaption": "Packing Amt",
+        "isEnable": false,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    },
+    {
+        "orderNo": 38,
+        "columnName": "netOrderRate",
+        "columnCaption": "Net Amount",
+        "isEnable": true,
+        "isEdit": true,
+        "max": "0",
+        "type": "text",
+        "isReadOnly": false
+    }
+]

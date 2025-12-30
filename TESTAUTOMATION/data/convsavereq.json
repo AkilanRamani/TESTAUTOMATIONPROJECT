@@ -1,0 +1,28 @@
+{
+    "itemData": [
+        {
+            "itemName": "FRI191",
+            "itemCode": "167",
+            "isMapped": "No",
+            "itemConvData": [
+                {
+                    "slNo": "1",
+                    "baseQty": "12",
+                    "uomCode": "3",
+                    "convQty": "1",
+                    "convUOM": "0",
+                    "convUnit": "0.08333333333333333",
+                    "uomPrice": "99",
+                    "uomTypeCode": "2",
+                    "allowedUom": "",
+                    "isApplicableOnline": "true",
+                    "symbol": "=",
+                    "convType": "UOM",
+                    "divQty": "1"
+                }
+            ]
+        }
+    ],
+    "processtype": "Save",
+    "sender": "ItemConversionService"
+}

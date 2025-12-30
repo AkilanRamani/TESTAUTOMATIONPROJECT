@@ -1,0 +1,71 @@
+
+11:34:00.562 [main] INFO  - Starting the REST Assured POST request
+11:34:03.845 [main] INFO  - Response Status Code: 201
+11:34:03.845 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:34:46.339 [main] INFO  - Starting the REST Assured POST request
+11:34:49.282 [main] INFO  - Response Status Code: 201
+11:34:49.283 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:36:22.880 [main] INFO  - Starting the REST Assured POST request
+11:36:22.904 [main] DEBUG - This is a DEBUG message
+11:36:25.810 [main] INFO  - Response Status Code: 201
+11:36:25.810 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:41:31.777 [main] INFO  - Starting the REST Assured POST request
+11:41:31.803 [main] DEBUG - This is a DEBUG message
+11:41:34.669 [main] INFO  - Response Status Code: 201
+11:41:34.671 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:41:52.594 [main] INFO  - Starting the REST Assured POST request
+11:41:52.630 [main] DEBUG - This is a DEBUG message
+11:41:55.566 [main] INFO  - Response Status Code: 201
+11:41:55.567 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:42:00.280 [main] INFO  - Starting the REST Assured POST request
+11:42:00.312 [main] DEBUG - This is a DEBUG message
+11:42:02.839 [main] INFO  - Response Status Code: 201
+11:42:02.840 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:49:44.785 [main] INFO  - Starting the REST Assured POST request
+11:49:44.809 [main] DEBUG - This is a DEBUG message
+11:49:47.235 [main] INFO  - Response Status Code: 201
+11:49:47.235 [main] INFO  - Response Body: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}
+11:50:31.277 [main] INFO  - Starting the REST Assured POST request
+11:50:31.308 [main] DEBUG - This is a DEBUG message
+11:50:34.224 [main] INFO  - Response Status Code: 201
+11:50:34.226 [main] INFO  - Response Body of the Request: {
+  "title": "foo",
+  "body": "bar",
+  "userId": 1,
+  "id": 101
+}

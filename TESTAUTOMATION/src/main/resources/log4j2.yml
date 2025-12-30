@@ -1,0 +1,50 @@
+Configuration:
+  status: warn
+  name: YAMLConfig
+
+  Appenders:
+    Console:
+      type: Console
+      name: ConsoleAppender
+      layout:
+        type: PatternLayout
+        pattern: "%d{ISO8601} [%t] %-5p %c{1} - %m%n"
+
+    File:
+      type: File
+      name: FileAppender
+      fileName: logs/application.log
+      layout:
+        type: PatternLayout
+        pattern: "%d{ISO8601} [%t] %-5p %c{1} - %m%n"
+
+    RollingFile:
+      type: RollingFile
+      name: RollingFileAppender
+      fileName: logs/rolling.log
+      filePattern: logs/rolling-%d{yyyy-MM-dd}-%i.log.gz
+      layout:
+        type: PatternLayout
+        pattern: "%d{ISO8601} [%t] %-5p %c{1} - %m%n"
+      policies:
+        time:
+          interval: 1
+          modulate: true
+        size:
+          size: 10MB
+
+  Loggers:
+    Root:
+      level: debug
+      appenderRefs:
+        - ref: ConsoleAppender
+        - ref: FileAppender
+        - ref: RollingFileAppender
+
+    Logger:
+      - name: com.example
+        level: info
+        additivity: false
+        appenderRefs:
+          - ref: ConsoleAppender
+          - ref: FileAppender

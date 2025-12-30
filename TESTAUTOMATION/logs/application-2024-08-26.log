@@ -1,0 +1,68 @@
+13:47:33.026 INFO  [main] LoggerSetup - Starting the REST Assured POST request
+13:47:33.064 INFO  [main] LoggerSetup - Read line: {
+13:47:33.065 INFO  [main] LoggerSetup - Read line:     "itemSelection": "All",
+13:47:33.066 INFO  [main] LoggerSetup - Read line:     "poNo": 0,
+13:47:33.067 INFO  [main] LoggerSetup - Read line:     "distCode": "1N60000205",
+13:47:33.067 INFO  [main] LoggerSetup - Read line:     "isDC": "",
+13:47:33.068 INFO  [main] LoggerSetup - Read line:     "isCST": "",
+13:47:33.069 INFO  [main] LoggerSetup - Read line:     "purType": "VAT",
+13:47:33.070 INFO  [main] LoggerSetup - Read line:     "isGST": "",
+13:47:33.072 INFO  [main] LoggerSetup - Read line:     "cstTax": "0",
+13:47:33.072 INFO  [main] LoggerSetup - Read line:     "category": "0",
+13:47:33.073 INFO  [main] LoggerSetup - Read line:     "outletId": 101,
+13:47:33.073 INFO  [main] LoggerSetup - Read line:     "searchItemParam": "",
+13:47:33.074 INFO  [main] LoggerSetup - Read line:     "itemType": 0
+13:47:33.074 INFO  [main] LoggerSetup - Read line: }
+13:48:31.954 INFO  [main] LoggerSetup - http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:48:31.969 INFO  [main] LoggerSetup - Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:48:31.969 INFO  [main] LoggerSetup - Request Body: {
+    "itemSelection": "All",
+    "poNo": 0,
+    "distCode": "1N60000205",
+    "isDC": "",
+    "isCST": "",
+    "purType": "VAT",
+    "isGST": "",
+    "cstTax": "0",
+    "category": "0",
+    "outletId": 101,
+    "searchItemParam": "",
+    "itemType": 0
+}
+
+13:48:31.970 INFO  [main] LoggerSetup - Response Status Code: 200
+13:48:31.970 INFO  [main] LoggerSetup - Response Body: {"status":"success","message":"Purchase Entry items fetched successfully","data":{"purchaseEntryItemsList":[],"calcExtraCess":false,"itemAvailable":false}}
+13:50:58.880 INFO  [main] LoggerSetup - Starting the REST Assured POST request
+13:50:58.893 INFO  [main] LoggerSetup - Read line: {
+13:50:58.894 INFO  [main] LoggerSetup - Read line:     "itemSelection": "All",
+13:50:58.895 INFO  [main] LoggerSetup - Read line:     "poNo": 0,
+13:50:58.895 INFO  [main] LoggerSetup - Read line:     "distCode": "1N60000205",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "isDC": "",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "isCST": "",
+13:50:58.896 INFO  [main] LoggerSetup - Read line:     "purType": "VAT",
+13:50:58.897 INFO  [main] LoggerSetup - Read line:     "isGST": "",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "cstTax": "0",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "category": "0",
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "outletId": 101,
+13:50:58.898 INFO  [main] LoggerSetup - Read line:     "searchItemParam": "",
+13:50:58.899 INFO  [main] LoggerSetup - Read line:     "itemType": 0
+13:50:58.899 INFO  [main] LoggerSetup - Read line: }
+13:51:00.581 INFO  [main] LoggerSetup - http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:51:00.593 INFO  [main] LoggerSetup - Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/purchaseEntry/newItems
+13:51:00.594 INFO  [main] LoggerSetup - Request Body: {
+    "itemSelection": "All",
+    "poNo": 0,
+    "distCode": "1N60000205",
+    "isDC": "",
+    "isCST": "",
+    "purType": "VAT",
+    "isGST": "",
+    "cstTax": "0",
+    "category": "0",
+    "outletId": 101,
+    "searchItemParam": "",
+    "itemType": 0
+}
+
+13:51:00.594 INFO  [main] LoggerSetup - Response Status Code: 200
+13:51:00.595 INFO  [main] LoggerSetup - Response Body: {"status":"success","message":"Purchase Entry items fetched successfully","data":{"purchaseEntryItemsList":[],"calcExtraCess":false,"itemAvailable":false}}

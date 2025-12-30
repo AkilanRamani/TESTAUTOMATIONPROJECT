@@ -1,0 +1,292 @@
+{
+    "mode": "UPDATE",
+    "offerPromotionModel": {
+        "isParent": 1,
+        "familyName": "Bill Offer - Disc %",
+        "familyId": 1,
+        "verticalName": "SUPER MARKET",
+        "familyType": "Bill_Disc %",
+        "familyDesc": "Purchase a range of bill amount and get N % offer on Bill amount",
+        "offerName": "srnithi",
+        "offerTypeId": 1,
+        "applySpan": 1,
+        "itemUomWiseOffer": 0,
+        "offerOnEachItem": 2,
+        "offerOnMrp": 0,
+        "batchWiseOffer": 0,
+        "blockSalesReturn": 0,
+        "allowMaxQuantity": 0,
+        "smsDesc": "test",
+        "offerId": "72",
+        "productPackType": 1,
+        "offerPackType": 1,
+        "schemeType": 1,
+        "offerNature": 1
+    },
+    "offerBillGridModel": {
+        "condition": 1,
+        "startAmount": 1000,
+        "endAmount": 0,
+        "notifyAmount": 90,
+        "offerValue": 1,
+        "offerExtraQty": 0,
+        "offerExtraCondition": 1
+    },
+    "offerScheduleGetModel": {
+        "offerPeriod": 0,
+        "happyDays": 0,
+        "happyHours": 0,
+        "offerForFirstNCustomers": 0,
+        "nCustomers": 0,
+        "customerType": 0,
+        "everyNBill": 0,
+        "offerOnNextShopping": 0,
+        "isCustCatOff": 0,
+        "applyForCust": 0,
+        "overrideOffer": 0,
+        "custSpecificOffer": 0,
+        "loyaltySlab": 0,
+        "happyDates": 0,
+        "offerSalesPeriod": 0,
+        "offerToDate": "",
+        "offerFromDate": "",
+        "salesPeriodMin": "2024-07-26T09:08:55.624Z",
+        "salesPeriodFrom": "",
+        "salesPeriodTo": "",
+        "loyaltyPoint": 0,
+        "happyDayDetails": [
+            {
+                "dayNumber": 1,
+                "dayName": "Sunday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 2,
+                "dayName": "Monday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 3,
+                "dayName": "Tuesday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 4,
+                "dayName": "Wednesday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 5,
+                "dayName": "Thursday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 6,
+                "dayName": "Friday",
+                "dayStatus": 0
+            },
+            {
+                "dayNumber": 7,
+                "dayName": "Saturday",
+                "dayStatus": 0
+            }
+        ],
+        "happyHourDetails": [
+            {
+                "happyHourFrom": "00:00",
+                "happyHourTo": "00:00",
+                "uniqueIndex": 0
+            }
+        ],
+        "happyHourUniqueIndex": 0,
+        "customerTypeDetails": [
+            {
+                "customerTypeId": 0,
+                "isApplicable": 0,
+                "customerTypeName": "DEFAULT"
+            },
+            {
+                "customerTypeId": 1,
+                "isApplicable": 0,
+                "customerTypeName": "Normal"
+            },
+            {
+                "customerTypeId": 3,
+                "isApplicable": 0,
+                "customerTypeName": "AAA"
+            },
+            {
+                "customerTypeId": 8,
+                "isApplicable": 0,
+                "customerTypeName": "CUST TYPE RE"
+            }
+        ],
+        "everyNBillDetails": [
+            {
+                "nBillNumber": 0,
+                "onEvery": 0
+            }
+        ],
+        "calcLoyOff": 0,
+        "applyDiscOff": 0,
+        "startDay": 0,
+        "endDay": 0
+    },
+    "offerOutletSpecificHdrModel": {
+        "offerOutletSpecificModels": [
+            {
+                "outletId": 101,
+                "outletName": "ARUN SUPERMARKET",
+                "confirmation": 1,
+                "status": 1,
+                "sendOutlet": 1,
+                "areaName": "NA",
+                "vatAreaName": "CHENNAI",
+                "toolsConfig": "r6834"
+            },
+            {
+                "outletId": 102,
+                "outletName": "DHEVA SUPERMARKET",
+                "confirmation": 1,
+                "status": 1,
+                "sendOutlet": 1,
+                "areaName": "NA",
+                "vatAreaName": "CHENNAI",
+                "toolsConfig": "tools31"
+            }
+        ]
+    },
+    "offerProductsRequestModel": {
+        "offerProductRequestModels": []
+    },
+    "offerIssuesRequestModel": {
+        "offerIssueRequestModels": []
+    },
+    "offerCustomersHdrModel": {
+        "offerCustomersModels": []
+    },
+    "offerCustCatHdrModel": {
+        "offerCustCatModels": []
+    },
+    "offerAuditModel": {
+        "offerScheduleGetModel": {
+            "offerPeriod": 0,
+            "happyDays": 0,
+            "happyDayDetails": [],
+            "happyHours": 0,
+            "happyHourDetails": [],
+            "offerForFirstNCustomers": "0",
+            "nCustomers": 0,
+            "customerType": 0,
+            "customerTypeDetails": [
+                {
+                    "customerTypeId": 0,
+                    "isApplicable": 0,
+                    "customerTypeName": "DEFAULT"
+                },
+                {
+                    "customerTypeId": 1,
+                    "isApplicable": 0,
+                    "customerTypeName": "Normal"
+                },
+                {
+                    "customerTypeId": 2,
+                    "isApplicable": 0,
+                    "customerTypeName": "BGHui"
+                },
+                {
+                    "customerTypeId": 3,
+                    "isApplicable": 0,
+                    "customerTypeName": "AAA"
+                },
+                {
+                    "customerTypeId": 4,
+                    "isApplicable": 0,
+                    "customerTypeName": "arch6"
+                },
+                {
+                    "customerTypeId": 5,
+                    "isApplicable": 0,
+                    "customerTypeName": "TRWYSHDGSH782738dsgfxsfcvdfgdfgdgdfdsdasdadasdfsdfsfsfdgdfdfdfdf dfdfdfdfdferef"
+                },
+                {
+                    "customerTypeId": 6,
+                    "isApplicable": 0,
+                    "customerTypeName": "wed171"
+                },
+                {
+                    "customerTypeId": 7,
+                    "isApplicable": 0,
+                    "customerTypeName": "DISC TYPE CUSTOMER"
+                },
+                {
+                    "customerTypeId": 8,
+                    "isApplicable": 0,
+                    "customerTypeName": "CUST TYPE RE"
+                },
+                {
+                    "customerTypeId": 9,
+                    "isApplicable": 0,
+                    "customerTypeName": "tue281"
+                },
+                {
+                    "customerTypeId": 10,
+                    "isApplicable": 0,
+                    "customerTypeName": "SYS 6831"
+                },
+                {
+                    "customerTypeId": 11,
+                    "isApplicable": 0,
+                    "customerTypeName": "ch"
+                },
+                {
+                    "customerTypeId": 12,
+                    "isApplicable": 0,
+                    "customerTypeName": "fri191"
+                }
+            ],
+            "everyNBill": 0,
+            "everyNBillDetails": [],
+            "applyForCust": 0,
+            "isCustCatOff": 0,
+            "calcLoyOff": 0,
+            "applyDiscOff": 0,
+            "overrideOffer": 0,
+            "custSpecificOffer": 0,
+            "happyDates": "0",
+            "startDay": 0,
+            "endDay": 0,
+            "offerSalesPeriod": 0,
+            "offerOnNextShopping": 0,
+            "loyaltySlab": 0,
+            "loyaltyPoint": 0
+        },
+        "offerOutletSpecificHdrModel": {
+            "offerOutletSpecificModels": [
+                {
+                    "outletId": 101,
+                    "outletName": "ARUN SUPERMARKET",
+                    "confirmation": 1,
+                    "status": 1,
+                    "sendOutlet": 1,
+                    "areaName": "NA",
+                    "vatAreaName": "CHENNAI",
+                    "toolsConfig": "r6834"
+                },
+                {
+                    "outletId": 102,
+                    "outletName": "DHEVA SUPERMARKET",
+                    "confirmation": 1,
+                    "status": 1,
+                    "sendOutlet": 1,
+                    "areaName": "NA",
+                    "vatAreaName": "CHENNAI",
+                    "toolsConfig": "tools31"
+                }
+            ]
+        },
+        "offerCustCatHdrModel": {
+            "offerCustCatModels": []
+        }
+    }
+}

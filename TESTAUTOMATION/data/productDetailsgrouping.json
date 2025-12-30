@@ -1,0 +1,20 @@
+{
+    "mappingStatus": 0,
+    "addOnItems": [],
+    "sellingPrice": "0",
+    "mpItemCode": "56",
+    "mainItems": [{
+        "itemQty": "12",
+        "itemName": "ABC345",
+        "itemCode": "111",
+        "actualItemQty": "12",
+        "conversionUnit": "0",
+        "hqConvCode": "0"
+    }],
+    "basicCost": "0",
+    "mpCode": "1",
+    "productQty": "1",
+    "replacementItems": [],
+    "productType": "K",
+    "productName": "CHOCOLATE ITEM 153"
+}

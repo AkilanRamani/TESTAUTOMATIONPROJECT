@@ -1,0 +1,17 @@
+{
+  "productType" : "1",
+  "type" : "S",
+  "base" : "0",
+  "groupCode" : "",
+  "bulkType" : "",
+  "spBasedOn" : "0",
+  "applyFor" : "0",
+  "refOutlet" : "",
+  "refArea" : "",
+  "catCode" : "",
+  "catValueCode" : "",
+  "itemCode" : "98",
+  "hstock" : true,
+  "catName" : "",
+  "childItems" : true
+}

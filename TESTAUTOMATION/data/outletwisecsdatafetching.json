@@ -1,0 +1,30 @@
+{
+    "status": "success",
+    "message": "Change Selling Data Fetched successfully",
+    "data": {
+        "outlets": "102,101,1025",
+        "csListItem": [
+            {
+                "itemCode": "991803",
+                "itemName": "CHECKSP",
+                "oldMRP": "300",
+                "newMRP": "300",
+                "oldSP": "287",
+                "newSP": "0.0",
+                "compId": "",
+                "purchasePrice": "100",
+                "batchNum": "NA",
+                "eanCode": "",
+                "newMinSP": "0",
+                "newMinSPCC": "0",
+                "additionalAmt": "",
+                "changeId": "0",
+                "parentItemCodes": "",
+                "subValueMRP": 0,
+                "subValueSP": 0
+            }
+        ],
+        "parentItemList": [],
+        "allowLessSp": false
+    }
+}

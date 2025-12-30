@@ -1,0 +1,28 @@
+{
+    "itemData": [
+        {
+            "itemName": "OCT181",
+            "itemCode": "991810",
+            "isMapped": "No",
+            "itemConvData": [
+                {
+                    "slNo": "1",
+                    "baseQty": "1",
+                    "uomCode": "7",
+                    "convQty": "12",
+                    "convUOM": "0",
+                    "convUnit": "12",
+                    "uomPrice": "0",
+                    "uomTypeCode": "5",
+                    "allowedUom": "",
+                    "isApplicableOnline": "true",
+                    "symbol": "=",
+                    "convType": "UOM",
+                    "divQty": "12"
+                }
+            ]
+        }
+    ],
+    "processtype": "Save",
+    "sender": "ItemConversionService"
+}

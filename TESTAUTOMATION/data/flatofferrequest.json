@@ -1,0 +1,14 @@
+{
+    "screenCode": "flatOffer",
+    "screenName": "Flat Offer",
+    "filterMaxHistory": 10,
+    "replaceIfExists": true,
+    "filterInfo": [
+        {
+            "filterValue": "1N60000005",
+            "filterValueDescription": "ARUN SUPERMARKET",
+            "filterName": "Supplier",
+            "filterCode": "supplier"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "itemConvMastBulkModels": [{
+        "referenceOutletId": 0,
+        "outletName": "ARUN SUPERMARKET",
+        "convBaseName": "KG",
+        "itemName": "HAMAAM",
+        "uomOnlinePrice": 234,
+        "outletId": 101,
+        "itemCode": "1",
+        "uomPrice": 123,
+        "convCode": "1"
+    }],
+    "ofilter": "101"
+}

@@ -1,0 +1,47 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "status": {
+            "type": "string"
+        },
+        "message": {
+            "type": "string"
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "familyId": { "type": "integer" },
+                "familyName": { "type": "string" },
+                "offerName": { "type": "string" },
+                "offerId": { "type": "integer" },
+                "familyDesc": { "type": "string" },
+                "applyClaim": { "type": "integer" },
+                "familyType": { "type": "string" },
+                "familyOn": { "type": "string" },
+                "applySpan": { "type": "integer" },
+                "productPackType": { "type": "integer" },
+                "offerPackType": { "type": "integer" },
+                "itemUomWiseOffer": { "type": "integer" },
+                "offerOnEachItem": { "type": "integer" },
+                "offerOnMrp": { "type": "integer" },
+                "batchWiseOffer": { "type": "integer" },
+                "blockSalesReturn": { "type": "integer" },
+                "allowMaxQuantity": { "type": "integer" },
+                "verticalName": { "type": "string" },
+                "childOfferName": { "type": "string" },
+                "parentOfferName": { "type": "string" },
+                "schemeType": { "type": "integer" },
+                "offerNature": { "type": "integer" },
+                "offerValue": { "type": "number" },
+                "smsDesc": { "type": "string" },
+                "offerTypeId": { "type": "integer" },
+                "parentOfferId": { "type": "integer" },
+                "isParent": { "type": "integer" },
+                "outletId": { "type": "integer" }
+            },
+            "required": ["familyId", "familyName", "offerName", "offerId", "familyDesc"]
+        }
+    },
+    "required": ["status", "message", "data"]
+}

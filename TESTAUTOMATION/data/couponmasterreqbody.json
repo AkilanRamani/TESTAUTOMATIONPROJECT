@@ -1,0 +1,15 @@
+{
+    "couponName": "CouponTest-1234578",
+    "serviceCharge": "100",
+    "addr1": "Test",
+    "addr2": null,
+    "pincode": "890123",
+    "contactPerson": "Akilan",
+    "phno": "7623389002",
+    "creditLimit": "12",
+    "creditAvailed": "2",
+    "status": "A",
+    "isSerial": 0,
+    "periodFrom": "29/08/2024",
+    "periodTo": "30/08/2024"
+}

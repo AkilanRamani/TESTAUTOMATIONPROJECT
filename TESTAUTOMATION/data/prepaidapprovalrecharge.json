@@ -1,0 +1,19 @@
+{
+    "rechargeId": 46,
+    "cid": "1N60000328",
+    "aid": "10060000328",
+    "totalRechargeAmount": 100,
+    "rechargeCardList": [
+        {
+            "serialId": 3046,
+            "itemCode": 7,
+            "patternId": 88,
+            "cardNumber": "SYSCORP00000103",
+            "currentBalance": 200,
+            "rechargeAmount": 300,
+            "totalAmount": 200,
+            "status": "A"
+        }
+    ]
+}
+

@@ -1,0 +1,1 @@
+{"status":"success","message":"UOM Types Fetched Successfully","data":[{"uomTypeCode":1,"uomTypeName":"Purchase"},{"uomTypeCode":2,"uomTypeName":"Supply"},{"uomTypeCode":3,"uomTypeName":"Sales"},{"uomTypeCode":4,"uomTypeName":"Production"},{"uomTypeCode":5,"uomTypeName":"Recipe"},{"uomTypeCode":6,"uomTypeName":"Indent"},{"uomTypeCode":7,"uomTypeName":"Inventory"}]}

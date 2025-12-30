@@ -1,0 +1,3 @@
+Exception Handling: Always handle IOException which may occur due to issues like the file not existing or being unreadable.
+Charset: When converting byte arrays to strings, ensure you use the correct charset (e.g., UTF-8) to correctly interpret the bytes as characters.
+Resources Management: Use try-with-resources or ensure that streams are closed properly to avoid resource leaks.

@@ -1,0 +1,22 @@
+{
+    "permanent": true,
+    "name": "Pankaj Kumar",
+    "id": 123,
+    "address": {
+        "zipcode": 95014,
+        "city": "San Jose",
+        "Street": "El Camino Real"
+    },
+    "phoneNumbers": ["akilan" , "akshaya"],
+    "role": "Developer",
+    "previous": [
+        {
+            "name": "xyz",
+            "years": 2
+        },
+        {
+            "name": "avf",
+            "years": 3
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+Error loading data into database: Invalid column index
+Error loading data into database: ORA-00001: unique constraint (RAYMEDI_HQ.SYS_C009040) violated
+
+Error loading data into database: ORA-00001: unique constraint (RAYMEDI_HQ.SYS_C009040) violated
+

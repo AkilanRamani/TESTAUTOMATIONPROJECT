@@ -1,0 +1,16 @@
+{
+    "parentRoleName": "hq_admin",
+    "productId": 5,
+    "roleId": "",
+    "roleOption": "S",
+    "accessType": "ALL",
+    "rptPIIOption": "0",
+    "outletName": "System Testing RPOS6",
+    "installationType": 0,
+    "roleDesc": "",
+    "exportOption": "Y",
+    "roleName": "ruGz4Wcnjm",
+    "selectedIds": [],
+    "outletCode": 1,
+    "parentRoleId": 2
+}

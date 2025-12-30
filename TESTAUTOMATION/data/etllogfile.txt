@@ -1,0 +1,39 @@
+Error occurred during ETL process: For input string: "HQ_ITEM_CODE"
+Error occurred during ETL process: For input string: "HQ_ITEM_CODE"
+Error occurred during ETL process: For input string: "HQ_ITEM_CODE"
+Skipping row due to number format exception: [911245378, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+Skipping row due to number format exception: [911234579, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+Error occurred during ETL process: Invalid column index
+SQL Error: Invalid column index for row: [911245378, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911234579, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911245378, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911234579, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911245378, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911234579, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911245378, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+SQL Error: Invalid column index for row: [911234579, 3, ACTIVE, 1, 0, Autosuser, SYSTIMESTAMP, 1N5, -1, CHOCO MILK GRAPES, 1, 5003, 1N60000011, Y, 1, 1, N, T]
+Error transforming row: Value for ITEM_PRODUCT_TYPE exceeds maximum length of 10
+Error transforming row: Value for ITEM_PRODUCT_TYPE exceeds maximum length of 10
+Error transforming row: Value for ITEM_PRODUCT_TYPE exceeds maximum length of 10
+Error transforming row: Value for ITEM_PRODUCT_TYPE exceeds maximum length of 10
+Error transforming row: Value for ITEM_PRODUCT_TYPE exceeds maximum length of 10
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error occurred during ETL process: ORA-00936: missing expression
+
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error transforming row: Invalid integer value for MAIN_CAT_CODE: ACTIVE
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error transforming row: Invalid integer value for MIGM_GENERIC_CODE: 1N5
+Error in row: {HQ_MFR_CODE=1N5, MIGM_GENERIC_CODE=-1, HQ_ITEM_CODE=897983631, CRT_DT_TIME="SYSTIMESTAMP", MAIN_CAT_CODE=3, ITEM_PACKING=1, MIH_GST_CODE=5003, MAIN_DIST_CODE=1N60000011, CRT_BY=Autosuser, ITEM_NAME=CHOCO MILK GRAPES, ITEM_ITEM_PER_UNIT=1, STATUS=ACTIVE, BE_CONF=N, ITEM_PRODUCT_TYPE=1, ITEM_INCLUSIVETAX=YR, FEATURED=0, PREPARED=T, TRANSACTION_ID=1} - Field must be a valid number.
+Error in row: {HQ_MFR_CODE=1N5, MIGM_GENERIC_CODE=-1, HQ_ITEM_CODE=878793632, CRT_DT_TIME="SYSTIMESTAMP", MAIN_CAT_CODE=3, ITEM_PACKING=1, MIH_GST_CODE=5003, MAIN_DIST_CODE=1N60000011, CRT_BY=Autosuser, ITEM_NAME=CHOCO MILK GRAPES, ITEM_ITEM_PER_UNIT=1, STATUS=ACTIVE, BE_CONF=N, ITEM_PRODUCT_TYPE=1, ITEM_INCLUSIVETAX=YR, FEATURED=0, PREPARED=T, TRANSACTION_ID=1} - Field must be a valid number.
+Error in row: {HQ_MFR_CODE=1N5, MIGM_GENERIC_CODE=-1, HQ_ITEM_CODE=897983631, CRT_DT_TIME="SYSTIMESTAMP", MAIN_CAT_CODE=3, ITEM_PACKING=1, MIH_GST_CODE=5003, MAIN_DIST_CODE=1N60000011, CRT_BY=Autosuser, ITEM_NAME=CHOCO MILK GRAPES, ITEM_ITEM_PER_UNIT=1, STATUS=ACTIVE, BE_CONF=N, ITEM_PRODUCT_TYPE=1, ITEM_INCLUSIVETAX=YR, FEATURED=0, PREPARED=T, TRANSACTION_ID=1} - Field must be a valid number.
+Error in row: {HQ_MFR_CODE=1N5, MIGM_GENERIC_CODE=-1, HQ_ITEM_CODE=878793632, CRT_DT_TIME="SYSTIMESTAMP", MAIN_CAT_CODE=3, ITEM_PACKING=1, MIH_GST_CODE=5003, MAIN_DIST_CODE=1N60000011, CRT_BY=Autosuser, ITEM_NAME=CHOCO MILK GRAPES, ITEM_ITEM_PER_UNIT=1, STATUS=ACTIVE, BE_CONF=N, ITEM_PRODUCT_TYPE=1, ITEM_INCLUSIVETAX=YR, FEATURED=0, PREPARED=T, TRANSACTION_ID=1} - Field must be a valid number.

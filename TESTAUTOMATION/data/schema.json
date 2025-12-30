@@ -1,0 +1,43 @@
+{
+    "type": "object",
+    "properties": {
+      "data": {
+        "type": "object",
+        "properties": {
+          "outlets": { "type": "string" },
+          "csListItem": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "itemCode": { "type": "string" },
+                "itemName": { "type": "string" },
+                "oldMRP": { "type": "string" },
+                "newMRP": { "type": "string" },
+                "oldSP": { "type": "string" },
+                "newSP": { "type": "string" },
+                "compId": { "type": "string" },
+                "purchasePrice": { "type": "string" },
+                "batchNum": { "type": "string" },
+                "eanCode": { "type": "string" },
+                "newMinSP": { "type": "string" },
+                "newMinSPCC": { "type": "string" },
+                "additionalAmt": { "type": "string" },
+                "changeId": { "type": "string" },
+                "subValueMRP": { "type": "number" },
+                "subValueSP": { "type": "number" }
+              },
+              "required": ["itemCode", "itemName", "oldMRP", "newMRP", "oldSP", "newSP", "compId", "purchasePrice", "batchNum", "eanCode", "newMinSP", "newMinSPCC", "additionalAmt", "changeId", "subValueMRP", "subValueSP"]
+            }
+          },
+          "parentItemList": { "type": "array" },
+          "allowLessSp": { "type": "boolean" }
+        },
+        "required": ["outlets", "csListItem", "parentItemList", "allowLessSp"]
+      },
+      "status": { "type": "string" },
+      "message": { "type": "string" }
+    },
+    "required": ["data", "status", "message"]
+  }
+  

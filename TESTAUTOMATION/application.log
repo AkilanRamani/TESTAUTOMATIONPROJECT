@@ -1,0 +1,110 @@
+Aug 22, 2024 1:06:26 PM JDBCAutomation.LoggerSetup test2
+INFO: Starting the REST Assured POST request
+Aug 22, 2024 1:06:26 PM JDBCAutomation.LoggerSetup test2
+FINE: This is a FINE level message
+Aug 22, 2024 1:06:26 PM JDBCAutomation.LoggerSetup test2
+WARNING: This is a WARNING level message
+Aug 22, 2024 1:06:28 PM JDBCAutomation.LoggerSetup test2
+INFO: Response Status Code: 200
+Aug 22, 2024 1:06:28 PM JDBCAutomation.LoggerSetup test2
+INFO: Response Body: {"status":"success","message":"Change Selling Data Fetched successfully","data":{"outlets":"102,101","csListItem":[{"itemCode":"5","itemName":"CHOCOLATE ITEM 102","oldMRP":"200","newMRP":"200","oldSP":"198","newSP":"0.0","compId":"","purchasePrice":"100","batchNum":"NA","eanCode":"","newMinSP":"0","newMinSPCC":"0","additionalAmt":"","changeId":"0","subValueMRP":0.0,"subValueSP":0.0}],"parentItemList":[],"allowLessSp":false}}
+Aug 24, 2024 2:19:33 PM JDBCAutomation.LoggerSetup test2
+INFO: Starting the REST Assured POST request
+Aug 24, 2024 2:19:35 PM JDBCAutomation.LoggerSetup test2
+INFO: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:19:35 PM JDBCAutomation.LoggerSetup test2
+INFO: Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:19:35 PM JDBCAutomation.LoggerSetup test2
+INFO: Request Body: {
+    "sender": "0",
+    "type": "S",
+    "base": "0",
+    "hstock": "0",
+    "catCode": "",
+    "catName": "",
+    "catValue": "",
+    "selectedOutlet": "101",
+    "selectedAreas": "",
+    "sendOutlet": "0",
+    "deliveryDate": "15/08/2024 3:22 PM",
+    "basedOn": "0",
+    "spgroupCode": "",
+    "spgroup": "",
+    "childItems": "0",
+    "conform": "0",
+    "parentItemList": [],
+    "changeSellingListItem": [
+        {
+            "itemCode": "3",
+            "itemName": "CHOCOLATE ITEM 100",
+            "oldMRP": "400",
+            "newMRP": 400,
+            "oldSP": "380",
+            "newSP": 400,
+            "compId": "",
+            "purchasePrice": "200",
+            "batchNum": "NA",
+            "eanCode": "",
+            "newMinSP": "0",
+            "newMinSPCC": "0",
+            "additionalAmt": "",
+            "changeId": "0",
+            "subValueMRP": 0,
+            "subValueSP": 0
+        }
+    ]
+}
+Aug 24, 2024 2:19:35 PM JDBCAutomation.LoggerSetup test2
+INFO: Response Status Code: 200
+Aug 24, 2024 2:19:35 PM JDBCAutomation.LoggerSetup test2
+INFO: Response Body: {"status":"success"}
+Aug 24, 2024 2:35:30 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Starting the REST Assured POST request
+Aug 24, 2024 2:35:32 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:35:32 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:35:32 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Request Body: {
+    "sender": "0",
+    "type": "S",
+    "base": "0",
+    "hstock": "0",
+    "catCode": "",
+    "catName": "",
+    "catValue": "",
+    "selectedOutlet": "101",
+    "selectedAreas": "",
+    "sendOutlet": "0",
+    "deliveryDate": "15/08/2024 3:22 PM",
+    "basedOn": "0",
+    "spgroupCode": "",
+    "spgroup": "",
+    "childItems": "0",
+    "conform": "0",
+    "parentItemList": [],
+    "changeSellingListItem": [
+        {
+            "itemCode": "3",
+            "itemName": "CHOCOLATE ITEM 100",
+            "oldMRP": "400",
+            "newMRP": 400,
+            "oldSP": "380",
+            "newSP": 400,
+            "compId": "",
+            "purchasePrice": "200",
+            "batchNum": "NA",
+            "eanCode": "",
+            "newMinSP": "0",
+            "newMinSPCC": "0",
+            "additionalAmt": "",
+            "changeId": "0",
+            "subValueMRP": 0,
+            "subValueSP": 0
+        }
+    ]
+}
+Aug 24, 2024 2:35:32 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Response Status Code: 200
+Aug 24, 2024 2:35:32 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Response Body: {"status":"success"}

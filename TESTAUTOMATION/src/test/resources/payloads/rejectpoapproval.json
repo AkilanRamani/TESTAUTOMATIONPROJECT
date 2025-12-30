@@ -1,0 +1,10 @@
+[
+    {
+        "poAutoId": 9,
+        "poNo": "387",
+        "orderPk": 387,
+        "outletId": 101,
+        "approvalStatus": 2,
+        "approvalRemarks": "Rejecting the PO"
+    }
+]

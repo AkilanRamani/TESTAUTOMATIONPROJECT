@@ -1,0 +1,55 @@
+package pojoclasses;
+
+import java.util.List;
+
+public class ItemData {
+
+	 private String itemName;
+	    private String itemCode;
+	    private String isMapped;
+	    private List<ItemConvData> itemConvData;
+
+	    // Getters and setters
+	    public String getItemName() {
+	        return itemName;
+	    }
+
+	    public void setItemName(String itemName) {
+	        this.itemName = itemName;
+	    }
+
+	    public String getItemCode() {
+	        return itemCode;
+	    }
+
+	    public void setItemCode(String itemCode) {
+	        this.itemCode = itemCode;
+	    }
+
+	    public String getIsMapped() {
+	        return isMapped;
+	    }
+
+	    public void setIsMapped(String isMapped) {
+	        this.isMapped = isMapped;
+	    }
+
+	    public List<ItemConvData> getItemConvData() {
+	        return itemConvData;
+	    }
+
+	    public void setItemConvData(List<ItemConvData> itemConvData) {
+	        this.itemConvData = itemConvData;
+	    }
+
+	    // toString method for debugging
+	    @Override
+	    public String toString() {
+	        return "ItemData{" +
+	                "itemName='" + itemName + '\'' +
+	                ", itemCode='" + itemCode + '\'' +
+	                ", isMapped='" + isMapped + '\'' +
+	                ", itemConvData=" + itemConvData +
+	                '}';
+	    }
+}

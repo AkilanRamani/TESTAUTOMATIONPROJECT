@@ -1,0 +1,137 @@
+{
+    "priceLevel": "117",
+    "outlets": [
+        {
+            "active": false,
+            "activeOutletId": "active3",
+            "outletId": 3,
+            "outletName": "outrr",
+            "sendOutlet": false,
+            "sendOutletId": "send3",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active4",
+            "outletId": 4,
+            "outletName": "TRE",
+            "sendOutlet": false,
+            "sendOutletId": "send4",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active12",
+            "outletId": 12,
+            "outletName": "apr161",
+            "sendOutlet": false,
+            "sendOutletId": "send12",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active33",
+            "outletId": 33,
+            "outletName": "33",
+            "sendOutlet": false,
+            "sendOutletId": "send33",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active43",
+            "outletId": 43,
+            "outletName": "systest271",
+            "sendOutlet": false,
+            "sendOutletId": "send43",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active101",
+            "outletId": 101,
+            "outletName": "ARUN SUPERMARKET",
+            "sendOutlet": false,
+            "sendOutletId": "send101",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active102",
+            "outletId": 102,
+            "outletName": "DHEVA SUPERMARKET",
+            "sendOutlet": true,
+            "sendOutletId": "send102",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active109",
+            "outletId": 109,
+            "outletName": "AKILAN",
+            "sendOutlet": false,
+            "sendOutletId": "send109",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active1000",
+            "outletId": 1000,
+            "outletName": "check",
+            "sendOutlet": false,
+            "sendOutletId": "send1000",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active1023",
+            "outletId": 1023,
+            "outletName": "SYSTEM OUTLET",
+            "sendOutlet": false,
+            "sendOutletId": "send1023",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active1024",
+            "outletId": 1024,
+            "outletName": "SYS 6831 outlet",
+            "sendOutlet": false,
+            "sendOutletId": "send1024",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active1025",
+            "outletId": 1025,
+            "outletName": "mon89",
+            "sendOutlet": false,
+            "sendOutletId": "send1025",
+            "oldActive": false,
+            "oldSendOutlet": false
+        },
+        {
+            "active": false,
+            "activeOutletId": "active1026",
+            "outletId": 1026,
+            "outletName": "fri191",
+            "sendOutlet": false,
+            "sendOutletId": "send1026",
+            "oldActive": false,
+            "oldSendOutlet": false
+        }
+    ],
+    "priceLevelType": "5",
+    "columnValues": "1,1"
+}

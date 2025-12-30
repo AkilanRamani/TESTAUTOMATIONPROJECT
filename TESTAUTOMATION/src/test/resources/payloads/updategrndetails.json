@@ -1,0 +1,11 @@
+[
+    {
+        "grnPk": 43,
+        "grnNo": "21",
+        "approvalInvoiceNo": "12",
+        "approvalInvoiceDate": "2025-08-28",
+        "outletId": 101,
+        "approvalStatus": 2,
+        "approvalRemarks": "test"
+    }
+]

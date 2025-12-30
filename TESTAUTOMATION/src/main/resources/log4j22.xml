@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="log4j22.xsd" status="WARN">
+   <Appenders>
+        <Console name="LogInJSON" target="SYSTEM_OUT">
+          <JsonTemplateLayout eventTemplateUri="classpath:LogstashJsonEventLayoutV1.json"/>
+         
+       	
+   	</Console>
+   </Appenders>
+   <Loggers>
+       <Logger name="JDBCAutomation" level="debug" additivity="false">
+           <AppenderRef ref="LogInJSON"/>
+       </Logger>
+       <Root level="error">
+           <AppenderRef ref="LogInJSON"/>
+       </Root>
+   </Loggers>
+</Configuration>

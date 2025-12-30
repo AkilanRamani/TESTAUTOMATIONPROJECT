@@ -1,0 +1,79 @@
+{
+    "configuration": {
+      "status": "WARN",
+      "appenders": {
+        "Console": {
+          "name": "Console",
+          "type": "Console",
+          "layout": {
+            "type": "PatternLayout",
+            "pattern": "%d [%t] %-5p %c - %m%n"
+          }
+        },
+        "File": {
+          "name": "File",
+          "type": "File",
+          "fileName": "logs/app.log",
+          "layout": {
+            "type": "PatternLayout",
+            "pattern": "%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5p %c - %m%n"
+          }
+        },
+        "RollingFile": {
+          "name": "RollingFile",
+          "type": "RollingFile",
+          "fileName": "logs/rolling-app.log",
+          "filePattern": "logs/rolling-app-%d{yyyy-MM-dd}-%i.log.gz",
+          "layout": {
+            "type": "PatternLayout",
+            "pattern": "%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5p %c - %m%n"
+          },
+          "policies": {
+            "SizeBasedTriggeringPolicy": {
+              "size": "10MB"
+            },
+            "TimeBasedTriggeringPolicy": {
+              "interval": 1,
+              "modulate": true
+            }
+          },
+          "defaultRolloverStrategy": {
+            "max": "5"
+          }
+        }
+      },
+      "loggers": {
+        "logger": {
+          "name": "JDBCAutomation",
+          "level": "debug",
+          "additivity": false,
+          "appenderRef": [
+            {
+              "ref": "Console"
+            },
+            {
+              "ref": "File"
+            },
+            {
+              "ref": "RollingFile"
+            }
+          ]
+        },
+        "root": {
+          "level": "error",
+          "appenderRef": [
+            {
+              "ref": "Console"
+            },
+            {
+              "ref": "File"
+            },
+            {
+              "ref": "RollingFile"
+            }
+          ]
+        }
+      }
+    }
+  }
+  

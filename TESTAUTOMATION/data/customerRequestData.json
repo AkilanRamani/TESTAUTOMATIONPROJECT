@@ -1,0 +1,20 @@
+{
+    "outletId": 101,
+    "cid": "1N60000201",
+    "mapped": false,
+    "effectFrom": "2024-08-17",
+    "effectTo": "2024-08-17",
+    "itemDetails": [
+        {
+            "itemCode": 178,
+            "itemName": "SYS CONV ITEM 4",
+            "srate": 200,
+            "prate": "",
+            "mrp": "",
+            "ptr": "",
+            "pts": "",
+            "effectedDate": "",
+            "status": 1
+        }
+    ]
+}

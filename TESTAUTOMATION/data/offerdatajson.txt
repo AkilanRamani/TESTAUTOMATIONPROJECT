@@ -1,0 +1,474 @@
+{
+"mode": "UPDATE",
+"offerAuditModel": {
+ "offerCustCatHdrModel": {
+ "offerCustCatModels": []
+ },
+ "offerIssuesRequestModel": {
+ "offerIssueRequestModels": [
+ {
+ "issueType": 0,
+"offerApplyTo": 1,
+ "offerApplyToValue": 0,
+"offerFor": "1",
+"offerIssues": [
+ {
+ "catId": 0,
+"code": 4,
+"convCode": 0,
+"convFactor": 0,
+"itemName": "CB 193
+NOTEBOOKS"
+ }
+ ],
+"offerType": "2",
+"offerValue": 20,
+"slNo": 1
+ }
+ ]
+ },
+ "offerOutletSpecificHdrModel": {
+ "offerOutletSpecificModels": []
+ },
+ "offerProductsRequestModel": {
+ "offerProductRequestModels": [
+ {
+ "exception": 0,
+"offerApplyTo": 0,
+"offerApplyToValue": 0,
+"offerBasedOn": "1",
+"offerCondition": 1,
+"offerFor": "1",
+"offerPercAmt": 0,
+"offerProducts": [
+ {
+ "catId": 0,
+"code": 4,
+"convCode": 0,
+"convFactor": 0,
+"name": "CB 193 NOTEBOOKS"
+ }
+ ],
+"offerValueFrom": 1,
+"offerValueTo": 1,
+"productType": 0,
+"slNo": 1
+ }
+ ]
+ },
+ "offerScheduleGetModel": {
+ "applyDiscOff": 0,
+ "applyForCust": 0,
+ "calcLoyOff": 0,
+ "customerType": 0,
+ "customerTypeDetails": [
+ {
+ "customerTypeId": 107,
+"customerTypeName": "Whole Sale",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 108,
+"customerTypeName": "Wholesale",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 109,
+"customerTypeName": "Corporatenewname",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 111,
+"customerTypeName": "premium",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 112,
+"customerTypeName": "Type ABC",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 113,
+"customerTypeName": "sample",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 114,
+"customerTypeName": "Customer Type-Silver",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 115,
+"customerTypeName": "XYZ",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 116,
+"customerTypeName": "cdgjxdgf",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 117,
+ "customerTypeName": "ds",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 118,
+"customerTypeName": "ABC",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 120,
+"customerTypeName": "Group 1`",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 122,
+"customerTypeName": "cus",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 126,
+"customerTypeName": "LKNK GOLD",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 127,
+"customerTypeName": "VIP customer",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 129,
+"customerTypeName": "silver",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 131,
+"customerTypeName": "Retail",
+"isApplicable": 0
+ },
+{
+ "customerTypeId": 132,
+"customerTypeName": "Socity Member",
+"isApplicable": 0
+ }
+ ],
+ "custSpecificOffer": 0,
+ "endDay": 0,
+ "everyNBill": 0,
+ "everyNBillDetails": [],
+ "happyDates": "0",
+ "happyDayDetails": [
+ {
+ "dayName": "Sunday",
+"dayNumber": 1,
+"dayStatus": 1
+ },
+{
+ "dayName": "Monday",
+"dayNumber": 2,
+"dayStatus": 0
+ },
+{
+ "dayName": "Tuesday",
+"dayNumber": 3,
+"dayStatus": 0
+ },
+{
+ "dayName": "Wednesday",
+"dayNumber": 4,
+"dayStatus": 0
+ },
+{
+ "dayName": "Thursday",
+"dayNumber": 5,
+"dayStatus": 0
+ },
+{
+ "dayName": "Friday",
+"dayNumber": 6,
+"dayStatus": 0
+ },
+{
+ "dayName": "Saturday",
+"dayNumber": 7,
+"dayStatus": 0
+ }
+ ],
+ "happyDays": 1,
+ "happyHourDetails": [],
+ "happyHours": 0,
+ "isCustCatOff": 0,
+ "loyaltyPoint": 0,
+ "loyaltySlab": 0,
+ "nCustomers": 0,
+ "offerForFirstNCustomers": "0",
+ "offerOnNextShopping": 0,
+ "offerPeriod": 0,
+ "offerSalesPeriod": 0,
+ "overrideOffer": 0,
+ "startDay": 0
+ }
+},
+"offerBillGridModel": {
+ "condition": 1,
+ "endAmount": 0,
+ "notifyAmount": 450,
+ "offerExtraCondition": 1,
+ "offerExtraQty": 0,
+ "offerValue": 20,
+ "startAmount": 500
+},
+"offerCustCatHdrModel": {
+ "offerCustCatModels": []
+},
+"offerCustomersHdrModel": {
+ "offerCustomersModels": []
+},
+"offerIssuesRequestModel": {
+ "offerIssueRequestModels": [
+ {
+ "catId": "",
+"exception": null,
+"issueType": 0,
+"offerApplyTo": 1,
+"offerApplyToValue": "",
+"offerBasedOn": null,
+"offerCondition": null,
+"offerFor": 1,
+"offerIssues": [
+ {
+ "batchNo": "",
+"catId": "",
+"code": 4,
+"convCode": "",
+"convFactor": "",
+"convType": ""
+ }
+ ],
+"offerType": 2,
+"offerValue": 20,
+"slNo": 1
+ }
+ ]
+},
+"offerOutletSpecificHdrModel": {
+ "offerOutletSpecificModels": []
+},
+"offerProductsRequestModel": {
+ "offerProductRequestModels": [
+ {
+ "catId": "",
+ "exception": 0,
+"offerApplyTo": 0,
+"offerApplyToValue": 0,
+"offerBasedOn": 1,
+"offerCondition": 1,
+"offerFor": 1,
+"offerPercAmt": {{Amount}},
+"offerProducts": [
+ {
+ "batchNo": "",
+"catId": "",
+"code": 4,
+"convCode": "",
+"convFactor": "",
+"convType": ""
+ }
+ ],
+"offerValueFrom": 1,
+"offerValueTo": 1,
+"productType": 0,
+"slNo": 1
+ }
+ ]
+},
+"offerPromotionModel": {
+ "applySpan": 1,
+ "familyDesc": "Buy X and Y with purchase a range of bill amount and
+get offer on identified item from group",
+ "familyId": 22,
+ "familyName": "Item with Bill Amt - All Item from group",
+ "familyType": "NA",
+ "isParent": 1,
+ "offerId": "91",
+ "offerName": "{{offername}}",
+ "offerNature": 1,
+ "offerOnEachItem": 2,
+ "offerOnMrp": 0,
+ "offerPackType": 1,
+ "offerTypeId": 1,
+ "productPackType": 1,
+ "schemeType": 1,
+ "smsDesc": "NA",
+ "verticalName": "DEPARTMENT STORES"
+},
+"offerScheduleGetModel": {
+ "applyDiscOff": 0,
+ "applyForCust": 0,
+ "calcLoyOff": 0,
+ "customerType": 0,
+ "customerTypeDetails": [
+ {
+ "customerTypeId": 107,
+"customerTypeName": "Whole Sale",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 108,
+"customerTypeName": "Wholesale",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 109,
+"customerTypeName": "Corporatenewname",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 111,
+"customerTypeName": "premium",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 112,
+"customerTypeName": "Type ABC",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 113,
+"customerTypeName": "sample",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 114,
+"customerTypeName": "Customer Type-Silver",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 115,
+"customerTypeName": "XYZ",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 116,
+"customerTypeName": "cdgjxdgf",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 117,
+"customerTypeName": "ds",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 118,
+"customerTypeName": "ABC",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 120,
+"customerTypeName": "Group 1`",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 122,
+"customerTypeName": "cus",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 126,
+"customerTypeName": "LKNK GOLD",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 127,
+"customerTypeName": "VIP customer",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 129,
+"customerTypeName": "silver",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 131,
+"customerTypeName": "Retail",
+"isApplicable": 0
+ },
+ {
+ "customerTypeId": 132,
+"customerTypeName": "Socity Member",
+"isApplicable": 0
+ }
+ ],
+ "custSpecificOffer": 0,
+ "endDay": 0,
+ "everyNBill": 0,
+ "everyNBillDetails": [
+ {
+ "nBillNumber": 0,
+"onEvery": 0
+ }
+ ],
+ "happyDates": 0,
+ "happyDayDetails": [
+ {
+ "dayName": "Sunday",
+"dayNumber": 1,
+"dayStatus": 1
+ },
+ {
+ "dayName": "Monday",
+"dayNumber": 2,
+"dayStatus": 0
+ },
+ {
+ "dayName": "Tuesday",
+"dayNumber": 3,
+"dayStatus": 0
+ },
+ {
+ "dayName": "Wednesday",
+"dayNumber": 4,
+"dayStatus": 0
+ },
+ {
+ "dayName": "Thursday",
+"dayNumber": 5,
+"dayStatus": 0
+ },
+ {
+ "dayName": "Friday",
+"dayNumber": 6,
+"dayStatus": 0
+ },
+ {
+ "dayName": "Saturday",
+"dayNumber": 7,
+"dayStatus": 0
+ }
+ ],
+ "happyDays": 1,
+ "happyHourDetails": [
+ {
+ "happyHourFrom": "00:00",
+"happyHourTo": "00:00",
+"uniqueIndex": 0
+ }
+ ],
+ "happyHours": 0,
+ "happyHourUniqueIndex": 0,
+ "isCustCatOff": 0,
+ "loyaltyPoint": 0,
+ "loyaltySlab": 0,
+ "nCustomers": 0,
+ "offerForFirstNCustomers": 0,
+ "offerFromDate": "",
+ "offerOnNextShopping": 0,
+ "offerPeriod": 0,
+ "offerSalesPeriod": 0,
+ "offerToDate": "",
+ "overrideOffer": 0,
+ "salesPeriodFrom": "",
+ "salesPeriodMin": "2024-06-29T06:34:05.782Z",
+ "salesPeriodTo": "",
+ "startDay": 0 } }

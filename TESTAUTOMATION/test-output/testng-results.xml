@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-01T12:23:59 IST" name="Default suite" finished-at="2025-09-01T12:24:13 IST" duration-ms="13985">
+    <groups>
+    </groups>
+    <test started-at="2025-09-01T12:23:59 IST" name="Default test" finished-at="2025-09-01T12:24:13 IST" duration-ms="13985">
+      <class name="extentreports.sampleAPITestautomation">
+        <test-method is-config="true" signature="setUpReport()[pri:0, instance:extentreports.sampleAPITestautomation@49e5f737]" started-at="2025-09-01T12:23:59 IST" name="setUpReport" finished-at="2025-09-01T12:23:59 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpReport -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:extentreports.sampleAPITestautomation@49e5f737]" started-at="2025-09-01T12:23:59 IST" name="setUp" finished-at="2025-09-01T12:24:00 IST" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="executeGetRequests()[pri:1, instance:extentreports.sampleAPITestautomation@49e5f737]" started-at="2025-09-01T12:24:00 IST" name="executeGetRequests" finished-at="2025-09-01T12:24:05 IST" duration-ms="5502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executeGetRequests -->
+        <test-method signature="executePostAndPutRequests()[pri:2, instance:extentreports.sampleAPITestautomation@49e5f737]" started-at="2025-09-01T12:24:05 IST" name="executePostAndPutRequests" finished-at="2025-09-01T12:24:13 IST" duration-ms="7834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- executePostAndPutRequests -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:extentreports.sampleAPITestautomation@49e5f737]" started-at="2025-09-01T12:24:13 IST" name="tearDown" finished-at="2025-09-01T12:24:32 IST" duration-ms="18976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- extentreports.sampleAPITestautomation -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

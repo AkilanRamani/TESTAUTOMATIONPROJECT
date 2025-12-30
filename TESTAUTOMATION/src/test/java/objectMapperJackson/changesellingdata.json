@@ -1,0 +1,39 @@
+{
+    "sender": "0",
+    "type": "S",
+    "base": "0",
+    "hstock": "1",
+    "catCode": "",
+    "catName": "",
+    "catValue": "",
+    "selectedOutlet": "101#102",
+    "selectedAreas": "",
+    "sendOutlet": "0",
+    "deliveryDate": "07/10/2024 4:14 PM",
+    "basedOn": "0",
+    "spgroupCode": "",
+    "spgroup": "",
+    "childItems": "1",
+    "conform": "0",
+    "parentItemList": [],
+    "changeSellingListItem": [
+        {
+            "itemCode": "99",
+            "itemName": "APR1604",
+            "oldMRP": "2900",
+            "newMRP": "2900",
+            "oldSP": "2000",
+            "newSP": 1999,
+            "compId": "",
+            "purchasePrice": "10",
+            "batchNum": "NA",
+            "eanCode": "",
+            "newMinSP": "0",
+            "newMinSPCC": "0",
+            "additionalAmt": "",
+            "changeId": "0",
+            "subValueMRP": 0,
+            "subValueSP": 0
+        }
+    ]
+}

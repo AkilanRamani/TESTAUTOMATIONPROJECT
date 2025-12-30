@@ -1,0 +1,36 @@
+{
+    "distCode": "101N407",
+    "itemModelList": [
+        {
+            "supplierName": "21",
+            "hqItemCode": 891179422,
+            "cat1": 0,
+            "cat2": 0,
+            "cat3": 0,
+            "cat4": 0,
+            "cat5": 0,
+            "cat6": 0,
+            "cat7": 0,
+            "cat8": 0,
+            "cat9": 0,
+            "cat10": 0,
+            "matrixCatDisplayName": "<b>PRODUCT TYPE :</b> LISt 7<br><b>CAT5H :</b> AKILAN<br><b>JHKK :</b> D<br><b>WED171 :</b> ASDKF",
+            "matrixCatFilterValue": "PRODUCT TYPE : LISt 7CAT5H : AKILANJHKK : DWED171 : ASDKF",
+            "itemName": "AUTO INDENT DSD WO DSQ",
+            "costPrice": 89,
+            "sellingPrice": 90,
+            "mrp": 90,
+            "margin": 1.1111111111111112,
+            "discPer": 0,
+            "validFrom": "29/08/2025",
+            "validTo": "08/09/2025",
+            "productionCost": 0,
+            "packingCost": 0,
+            "uom": " ",
+            "oldCostPrice": 0,
+            "oldSellingPrice": 0,
+            "oldMrp": 0,
+            "validMrp": 1
+        }
+    ]
+}

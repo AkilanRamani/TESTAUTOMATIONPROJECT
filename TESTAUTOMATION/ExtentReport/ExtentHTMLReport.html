@@ -1,0 +1,2810 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title></title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary"></span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Sep 4, 2024 02:38:58 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('author-view')">
+<a id="nav-author" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-user"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-user"></i></a>
+<ul id="author-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">AKILAN</a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">SMOKETESTING</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">fetchCategoryListValues</p>
+            <p class="text-sm">
+              <span>2:38:58 PM</span> / <span>00:00:03:890</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">fetchCategoryListValues</h5>
+<span class='badge badge-success'>09.04.2024 2:38:58 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:02 PM</span>
+<span class='badge badge-default'>00:00:03:890</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:38:58 PM</td>
+        <td>
+          <span class='badge white-text green'>fetchCategoryListValuesHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:02 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "listvalues": [
+        {
+            "listID": 28,
+            "catID": 10,
+            "listName": "1"
+        }
+    ],
+    "count": 1,
+    "total_records": 1,
+    "current_page": 1,
+    "per_page": 50,
+    "total_pages": 1
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">flatOfferFilterDetailsFetch</p>
+            <p class="text-sm">
+              <span>2:39:02 PM</span> / <span>00:00:00:901</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">flatOfferFilterDetailsFetch</h5>
+<span class='badge badge-success'>09.04.2024 2:39:02 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:03 PM</span>
+<span class='badge badge-default'>00:00:00:901</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:02 PM</td>
+        <td>
+          <span class='badge white-text green'>flatOfferFilterDetailsFetchHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:03 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "message": "Filter Details Saved Successfully",
+    "status": "success"
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">flatOfferFilterDetailsLoad</p>
+            <p class="text-sm">
+              <span>2:39:03 PM</span> / <span>00:00:00:731</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">flatOfferFilterDetailsLoad</h5>
+<span class='badge badge-success'>09.04.2024 2:39:03 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:04 PM</span>
+<span class='badge badge-default'>00:00:00:731</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:03 PM</td>
+        <td>
+          <span class='badge white-text green'>flatOfferFilterDetailsLoadHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:04 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "message": "Filter Details Saved Successfully",
+    "status": "success"
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">readingFileFromExtFile</p>
+            <p class="text-sm">
+              <span>2:39:04 PM</span> / <span>00:00:00:657</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">readingFileFromExtFile</h5>
+<span class='badge badge-success'>09.04.2024 2:39:04 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:05 PM</span>
+<span class='badge badge-default'>00:00:00:657</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:04 PM</td>
+        <td>
+          <span class='badge white-text green'>readingFileFromExtFileHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:05 PM</td>
+        <td>
+          No Tests Matches
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">saveOff</p>
+            <p class="text-sm">
+              <span>2:39:05 PM</span> / <span>00:00:00:743</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">saveOff</h5>
+<span class='badge badge-success'>09.04.2024 2:39:05 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:05 PM</span>
+<span class='badge badge-default'>00:00:00:743</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:05 PM</td>
+        <td>
+          <span class='badge white-text green'>saveOffHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:05 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "status": "success",
+    "message": "Offer Name : 1e822d76-65ee-4817-9e7b-d66059978cde  created  successfully.",
+    "data": 139
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">test1</p>
+            <p class="text-sm">
+              <span>2:39:05 PM</span> / <span>00:00:00:762</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">test1</h5>
+<span class='badge badge-success'>09.04.2024 2:39:05 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:06 PM</span>
+<span class='badge badge-default'>00:00:00:762</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:05 PM</td>
+        <td>
+          <span class='badge white-text green'>test1Has been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:06 PM</td>
+        <td>
+          <ol><li>The key is : Content-Encoding:The value is : gzip</li><li>The key is : vary:The value is : accept-encoding</li><li>The key is : X-Content-Type-Options:The value is : nosniff</li><li>The key is : Keep-Alive:The value is : timeout=20</li><li>The Success Status code is :200</li><li>The key is : Content-Type:The value is : application/json</li><li>The key is : Transfer-Encoding:The value is : chunked</li><li>The key is : Date:The value is : Wed, 04 Sep 2024 09:06:19 GMT</li><li>The Response Type is ::application/json</li><li>The key is : X-Frame-Options:The value is : SAMEORIGIN</li><li>The key is : Connection:The value is : keep-alive</li><li>The Response Body is : :{
+    "status": "success",
+    "message": "Success",
+    "data": [
+        {
+            "outletId": 0,
+            "familyId": 1,
+            "familyName": "Bill Offer - Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "Bill",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Purchase a range of bill amount and get N % offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 2,
+            "familyName": "Bill Offer - Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "Bill",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Purchase a range of bill amount and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 3,
+            "familyName": "Bill Offer - Free",
+            "familyType": "Free",
+            "familyOfferOn": "Bill",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Purchase a range of bill amount and get X or Y item free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 4,
+            "familyName": "Bill Offer - Free(Set)",
+            "familyType": "Free",
+            "familyOfferOn": "Bill",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Purchase a range of bill amount and get X and Y item free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 5,
+            "familyName": "Item - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N % discount offer on X"
+        },
+        {
+            "outletId": 0,
+            "familyId": 6,
+            "familyName": "Item - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N discount offer on X"
+        },
+        {
+            "outletId": 0,
+            "familyId": 7,
+            "familyName": "Item - Free",
+            "familyType": "Free",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 8,
+            "familyName": "Item - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 9,
+            "familyName": "Item - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 10,
+            "familyName": "Item - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get X on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 11,
+            "familyName": "Item - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N discount amount offer on rate"
+        },
+        {
+            "outletId": 0,
+            "familyId": 12,
+            "familyName": "Item - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 13,
+            "familyName": "Item with Bill Amt - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N % discount offer on X"
+        },
+        {
+            "outletId": 0,
+            "familyId": 14,
+            "familyName": "Item with Bill Amt - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N discount offer on X"
+        },
+        {
+            "outletId": 0,
+            "familyId": 15,
+            "familyName": "Item with Bill Amt - Free",
+            "familyType": "Free",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 16,
+            "familyName": "Item with Bill Amt - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N % discount offer on bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 17,
+            "familyName": "Item with Bill Amt - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 18,
+            "familyName": "Item with Bill Amt - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get X on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 19,
+            "familyName": "Item with Bill Amt - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N discount amount offer on rate"
+        },
+        {
+            "outletId": 0,
+            "familyId": 20,
+            "familyName": "Item with Bill Amt - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 21,
+            "familyName": "Item - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 22,
+            "familyName": "Item with Bill Amt - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Item with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X and Y with purchase a range of bill amount and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 23,
+            "familyName": "Group - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N % discount offer on X group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 24,
+            "familyName": "Group - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N discount offer on X group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 25,
+            "familyName": "Group - Free",
+            "familyType": "Free",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 26,
+            "familyName": "Group - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 27,
+            "familyName": "Group - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 28,
+            "familyName": "Group - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get X on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 29,
+            "familyName": "Group - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 30,
+            "familyName": "Group - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 31,
+            "familyName": "Group with Bill Amt - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get N % discount offer on X group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 32,
+            "familyName": "Group with Bill Amt - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get N discount offer on X group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 33,
+            "familyName": "Group with Bill Amt - Free",
+            "familyType": "Free",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount  and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 34,
+            "familyName": "Group with Bill Amt - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount  and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 35,
+            "familyName": "Group with Bill Amt - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 36,
+            "familyName": "Group with Bill Amt - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get X on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 37,
+            "familyName": "Group with Bill Amt - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 38,
+            "familyName": "Group with Bill Amt - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 39,
+            "familyName": "Group - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Group",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 40,
+            "familyName": "Group with Bill Amt - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Group with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X group with purchase a range of bill amount and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 41,
+            "familyName": "Category - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N % discount offer on X category"
+        },
+        {
+            "outletId": 0,
+            "familyId": 42,
+            "familyName": "Category - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N discount offer on X category"
+        },
+        {
+            "outletId": 0,
+            "familyId": 43,
+            "familyName": "Category - Free",
+            "familyType": "Free",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 44,
+            "familyName": "Category - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 45,
+            "familyName": "Category - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 46,
+            "familyName": "Category - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 47,
+            "familyName": "Category - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 48,
+            "familyName": "Category with Bill Amt - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N % discount offer on X category"
+        },
+        {
+            "outletId": 0,
+            "familyId": 49,
+            "familyName": "Category with Bill Amt - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N discount offer on X category"
+        },
+        {
+            "outletId": 0,
+            "familyId": 50,
+            "familyName": "Category with Bill Amt - Free",
+            "familyType": "Free",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X with purchase a range of bill amount category and get X free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 51,
+            "familyName": "Category with Bill Amt - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 52,
+            "familyName": "Category with Bill Amt - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 53,
+            "familyName": "Category with Bill Amt - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 54,
+            "familyName": "Category with Bill Amt - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 55,
+            "familyName": "Category - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "CATEGORY",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 56,
+            "familyName": "Category with Bill Amt - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "CATEGORY with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X category with purchase a range of bill amount and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 57,
+            "familyName": "This OR That - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "THIS OR THAT",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N % discount offer on X or Y"
+        },
+        {
+            "outletId": 0,
+            "familyId": 58,
+            "familyName": "This OR That - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N discount offer on X or Y"
+        },
+        {
+            "outletId": 0,
+            "familyId": 59,
+            "familyName": "This OR That - Free",
+            "familyType": "Free",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get X or Y free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 60,
+            "familyName": "This OR That - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 61,
+            "familyName": "This OR That - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 62,
+            "familyName": "This OR That - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 63,
+            "familyName": "This OR That - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 64,
+            "familyName": "This OR That with Bill Amt - Disc %",
+            "familyType": "Dis %",
+            "familyOfferOn": "THIS OR THAT",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N % discount offer on X or Y"
+        },
+        {
+            "outletId": 0,
+            "familyId": 65,
+            "familyName": "This OR That with Bill Amt - Disc Amt",
+            "familyType": "Dis Amt",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N discount offer on X or Y"
+        },
+        {
+            "outletId": 0,
+            "familyId": 66,
+            "familyName": "This OR That with Bill Amt - Free",
+            "familyType": "Free",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get X or Y free"
+        },
+        {
+            "outletId": 0,
+            "familyId": 67,
+            "familyName": "This OR That with Bill Amt - Bill Disc %",
+            "familyType": "Bill_Disc %",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N % discount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 68,
+            "familyName": "This OR That with Bill Amt - Bill Disc Amt",
+            "familyType": "Bill_Disc Amt",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N amount offer on Bill amount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 69,
+            "familyName": "This OR That with Bill Amt - Unit Discount",
+            "familyType": "Unit Dis",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N discount amount offer on Unit Discount"
+        },
+        {
+            "outletId": 0,
+            "familyId": 70,
+            "familyName": "This OR That with Bill Amt - Scratch Card",
+            "familyType": "Scratch Card",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get N no of scratch card"
+        },
+        {
+            "outletId": 0,
+            "familyId": 71,
+            "familyName": "This OR That - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 72,
+            "familyName": "This OR That with Bill Amt - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "This OR That with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 73,
+            "familyName": "Customized - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Customized",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Customized offer(Create offer as per customer need) get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 74,
+            "familyName": "Customized with Bill Amt - All Item from group",
+            "familyType": "NA",
+            "familyOfferOn": "Customized with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Customized offer(Create offer as per customer need) with purchase a range of bill amount and get offer on identified item from group"
+        },
+        {
+            "outletId": 0,
+            "familyId": 75,
+            "familyName": "Ration Price",
+            "familyType": "Ration",
+            "familyOfferOn": "Item",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy first N number on ration price on each month"
+        },
+        {
+            "outletId": 0,
+            "familyId": 76,
+            "familyName": "This OR That - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "This OR That",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y and get X or Y on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 77,
+            "familyName": "This OR That with Bill Amt - Spl Price",
+            "familyType": "Rate",
+            "familyOfferOn": "This OR That with Bill Amt",
+            "familyOfferSelection": "NA",
+            "familyStatus": 0,
+            "familyRemarks": "Buy X or Y with purchase a range of bill amount and get X or Y on special price"
+        },
+        {
+            "outletId": 0,
+            "familyId": 78,
+            "familyName": "Monthly Ration",
+            "familyType": "MonthlyRation",
+            "familyOfferOn": "MonthlyRation with Bill Amt",
+            "familyOfferSelection": "Next Item",
+            "familyStatus": 0,
+            "familyRemarks": "Monthly Ration offer, Allows to sell items based on predefined criteria for the current month."
+        }
+    ]
+}</li></ol>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">test2</p>
+            <p class="text-sm">
+              <span>2:39:06 PM</span> / <span>00:00:00:998</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">test2</h5>
+<span class='badge badge-success'>09.04.2024 2:39:06 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:07 PM</span>
+<span class='badge badge-default'>00:00:00:998</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:06 PM</td>
+        <td>
+          <span class='badge white-text green'>test2Has been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:07 PM</td>
+        <td>
+          <ol><li>The Response Body is : :{
+    "status": "success",
+    "message": "Success",
+    "data": [
+        {
+            "offerId": 13,
+            "offerName": "KJKHHHJHJHKJKHHHJHJHJHJHJNJBNKNKNKNKNKNJKHNJKBJBJBJNJMNJMBJMJHJHJNJBNKNKNKNKNKNJKHNJKBJBJBJNJMNJMBJM"
+        },
+        {
+            "offerId": 24,
+            "offerName": "ITEM DSIC AMT SYST"
+        },
+        {
+            "offerId": 37,
+            "offerName": "sys 6831 offer"
+        },
+        {
+            "offerId": 64,
+            "offerName": "UOMOFFER"
+        },
+        {
+            "offerId": 92,
+            "offerName": "1019a66a-b199-4e1d-a6b4-726a5fd68775"
+        },
+        {
+            "offerId": 96,
+            "offerName": "5d063711-d42a-4938-99a0-ea32d368de76"
+        },
+        {
+            "offerId": 110,
+            "offerName": "20b7e1a8-e1dc-41bf-acce-35ddf296b176"
+        },
+        {
+            "offerId": 111,
+            "offerName": "BillOffer-1234908"
+        },
+        {
+            "offerId": 126,
+            "offerName": "TESTOF123F"
+        },
+        {
+            "offerId": 128,
+            "offerName": "AKILAnakilam"
+        },
+        {
+            "offerId": 129,
+            "offerName": "097"
+        },
+        {
+            "offerId": 130,
+            "offerName": "Test098717890"
+        },
+        {
+            "offerId": 134,
+            "offerName": "e75aa1c4-0178-4acd-a20c-b589aecc811c"
+        },
+        {
+            "offerId": 135,
+            "offerName": "acfad453-4253-4fdb-ae77-8174307e889e"
+        },
+        {
+            "offerId": 136,
+            "offerName": "c47146d6-8f58-447b-ac44-1733fda4e58a"
+        },
+        {
+            "offerId": 137,
+            "offerName": "9b74759f-3015-4a41-ac80-308d43724b6b"
+        },
+        {
+            "offerId": 2,
+            "offerName": "Item amount"
+        },
+        {
+            "offerId": 6,
+            "offerName": "TESTING SYSTEM"
+        },
+        {
+            "offerId": 10,
+            "offerName": "Bill offer disc amount"
+        },
+        {
+            "offerId": 12,
+            "offerName": "ERTYUILJHGFDGHJNHGFDSFGHJHJGFHGJGFHJGCVBGCVGHFCGVHFHFHGVHGVGHVGHVHVHHVHVHGVGHVGHBCVHGDSFGHJGFDSFGHJG"
+        },
+        {
+            "offerId": 16,
+            "offerName": "sdfd"
+        },
+        {
+            "offerId": 19,
+            "offerName": "j"
+        },
+        {
+            "offerId": 20,
+            "offerName": "j90"
+        },
+        {
+            "offerId": 44,
+            "offerName": "klol"
+        },
+        {
+            "offerId": 45,
+            "offerName": "QWERTY"
+        },
+        {
+            "offerId": 50,
+            "offerName": "hj"
+        },
+        {
+            "offerId": 53,
+            "offerName": "pouty"
+        },
+        {
+            "offerId": 59,
+            "offerName": "BillOffer"
+        },
+        {
+            "offerId": 60,
+            "offerName": "BillOffer-1234"
+        },
+        {
+            "offerId": 61,
+            "offerName": "Flat Offer - 12345"
+        },
+        {
+            "offerId": 62,
+            "offerName": "FlatOfferDisCountRetail"
+        },
+        {
+            "offerId": 65,
+            "offerName": "AK0987"
+        },
+        {
+            "offerId": 66,
+            "offerName": "SplPriceForItem"
+        },
+        {
+            "offerId": 68,
+            "offerName": "Test Offer"
+        },
+        {
+            "offerId": 73,
+            "offerName": "iuauh1qauh"
+        },
+        {
+            "offerId": 74,
+            "offerName": "Testing12345"
+        },
+        {
+            "offerId": 76,
+            "offerName": "Sham Offer Details 9087"
+        },
+        {
+            "offerId": 78,
+            "offerName": "Amma12345"
+        },
+        {
+            "offerId": 79,
+            "offerName": "A-12345"
+        },
+        {
+            "offerId": 81,
+            "offerName": "Amma1234588"
+        },
+        {
+            "offerId": 93,
+            "offerName": "3f3086f3-e1c3-4879-a186-309c8404f85d"
+        },
+        {
+            "offerId": 108,
+            "offerName": "jhbkj"
+        },
+        {
+            "offerId": 109,
+            "offerName": "d48b985b-6358-40b1-b6eb-e8eb2d86a1c1"
+        },
+        {
+            "offerId": 120,
+            "offerName": "DIWALINEWSALEOFFEER"
+        },
+        {
+            "offerId": 125,
+            "offerName": "TESTOFF"
+        },
+        {
+            "offerId": 127,
+            "offerName": "TEST12OF123F"
+        },
+        {
+            "offerId": 132,
+            "offerName": "Tes34tUOM"
+        },
+        {
+            "offerId": 138,
+            "offerName": "466e5037-f23a-4d8f-a6cf-16d7731a39be"
+        },
+        {
+            "offerId": 139,
+            "offerName": "1e822d76-65ee-4817-9e7b-d66059978cde"
+        },
+        {
+            "offerId": 140,
+            "offerName": "520b7e14-4341-4f07-92b1-2393291d1127"
+        },
+        {
+            "offerId": 4,
+            "offerName": "dcds"
+        },
+        {
+            "offerId": 5,
+            "offerName": "TEST SYST"
+        },
+        {
+            "offerId": 8,
+            "offerName": "ccv"
+        },
+        {
+            "offerId": 11,
+            "offerName": "ITEM DISC 102"
+        },
+        {
+            "offerId": 14,
+            "offerName": "666"
+        },
+        {
+            "offerId": 15,
+            "offerName": "cdf"
+        },
+        {
+            "offerId": 17,
+            "offerName": "Test12345"
+        },
+        {
+            "offerId": 18,
+            "offerName": "Uiii"
+        },
+        {
+            "offerId": 21,
+            "offerName": "dfghnjm"
+        },
+        {
+            "offerId": 23,
+            "offerName": "BILL DISC SYST"
+        },
+        {
+            "offerId": 25,
+            "offerName": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"
+        },
+        {
+            "offerId": 26,
+            "offerName": "77777777777777"
+        },
+        {
+            "offerId": 30,
+            "offerName": "678i9op"
+        },
+        {
+            "offerId": 31,
+            "offerName": "Zxcvbnm,."
+        },
+        {
+            "offerId": 32,
+            "offerName": "B1"
+        },
+        {
+            "offerId": 36,
+            "offerName": "mon2711"
+        },
+        {
+            "offerId": 58,
+            "offerName": "wertyghu"
+        },
+        {
+            "offerId": 63,
+            "offerName": "FlatOfferDisCountRetailDisc"
+        },
+        {
+            "offerId": 67,
+            "offerName": "iopuyt"
+        },
+        {
+            "offerId": 71,
+            "offerName": "0239adc4-e1e9-4ae9-af12-eedf965b658f"
+        },
+        {
+            "offerId": 72,
+            "offerName": "srnithi"
+        },
+        {
+            "offerId": 75,
+            "offerName": "Sham Offer Details"
+        },
+        {
+            "offerId": 84,
+            "offerName": "COFFETEA12dfrgybhyh"
+        },
+        {
+            "offerId": 86,
+            "offerName": "CHENNAI123213"
+        },
+        {
+            "offerId": 87,
+            "offerName": "CHENNAI123213908754321"
+        },
+        {
+            "offerId": 114,
+            "offerName": "diwaliOffer"
+        },
+        {
+            "offerId": 115,
+            "offerName": "diwaliOff"
+        },
+        {
+            "offerId": 117,
+            "offerName": "Christ"
+        },
+        {
+            "offerId": 121,
+            "offerName": "f1a92576"
+        },
+        {
+            "offerId": 3,
+            "offerName": "Bill offer"
+        },
+        {
+            "offerId": 27,
+            "offerName": "87"
+        },
+        {
+            "offerId": 28,
+            "offerName": "79999999999999999"
+        },
+        {
+            "offerId": 29,
+            "offerName": "9"
+        },
+        {
+            "offerId": 34,
+            "offerName": "TESTING CUST TYPE SYS"
+        },
+        {
+            "offerId": 38,
+            "offerName": "hamam offer"
+        },
+        {
+            "offerId": 40,
+            "offerName": "12345 89076 12345 12345 akilan 890711g11 iiiiiii iiii90i1 jjj 1234 kkkkk 8901u2n ujujj 90oiu hjjqjhq pos opppp 122gsjnsnnnnnnnnnnnnn iiksss"
+        },
+        {
+            "offerId": 41,
+            "offerName": "12345 89076 12345 12345 akilan 89011g11 iiiiiii iiii90i1 jjj 1 jjjkkkkk 8901u2n ujujj 90oiu hjjqjhq pos opppp 122gsjnsnnnnnnnnnnnnn iiksssii"
+        },
+        {
+            "offerId": 42,
+            "offerName": "ddddddddddddddddddddddddddddddd 6666666666666666777777777777777777 111111111111111111111 rrrrrrrrrrrrrrrrrrrrrrrrrrrrr 5555555555555555555"
+        },
+        {
+            "offerId": 43,
+            "offerName": "q1w1wwd cfwerf ;f;lqrfqff lkkkkkk ioiiiiiiiiiiiiiiiiiiiii 11111111111111 333333333333333333 99999999999999 555555555555 dddddddddddddd sddd"
+        },
+        {
+            "offerId": 46,
+            "offerName": "qweryiii"
+        },
+        {
+            "offerId": 47,
+            "offerName": "akoilan808"
+        },
+        {
+            "offerId": 48,
+            "offerName": "as"
+        },
+        {
+            "offerId": 51,
+            "offerName": "8i"
+        },
+        {
+            "offerId": 52,
+            "offerName": "u"
+        },
+        {
+            "offerId": 54,
+            "offerName": "kkkkkkkkkkkkkkkkkkkkk kkkkkkkkkkkkkkkk 2qoij2222222222222222 2wAwswhamm 999999999992222222222222222 jkJJJJJJJJJJJJJJJJJJJJJ NIOOOOOIIIIIOK00"
+        },
+        {
+            "offerId": 55,
+            "offerName": "ak09123"
+        },
+        {
+            "offerId": 56,
+            "offerName": "remain"
+        },
+        {
+            "offerId": 69,
+            "offerName": "UOMWISEOFFER"
+        },
+        {
+            "offerId": 70,
+            "offerName": "UOMWISEOFFER123"
+        },
+        {
+            "offerId": 77,
+            "offerName": "Test Offer - AK12345"
+        },
+        {
+            "offerId": 83,
+            "offerName": "COFFETEA12"
+        },
+        {
+            "offerId": 85,
+            "offerName": "CHENNAI"
+        },
+        {
+            "offerId": 91,
+            "offerName": "1b249c81-79c8-4565-9ea8-4f6866e77038"
+        },
+        {
+            "offerId": 95,
+            "offerName": "kjub;o"
+        },
+        {
+            "offerId": 97,
+            "offerName": "d087c535-6be1-477c-a539-a944afb4a564"
+        },
+        {
+            "offerId": 98,
+            "offerName": "50b5a5fa-b272-4da5-9258-902306f59be6"
+        },
+        {
+            "offerId": 99,
+            "offerName": "20e36e26-6730-4049-bca9-dd49b51c0875"
+        },
+        {
+            "offerId": 100,
+            "offerName": "b3efb09f-94b0-46ea-9deb-16b5d689c131"
+        },
+        {
+            "offerId": 101,
+            "offerName": "4444663f-8b86-4a7d-a0ba-15dee35749ec"
+        },
+        {
+            "offerId": 102,
+            "offerName": "adf8e4b6-7df2-49af-953a-1e4160711b86"
+        },
+        {
+            "offerId": 103,
+            "offerName": "a4ef3a37-11a9-4945-b07b-32a35f97b316"
+        },
+        {
+            "offerId": 104,
+            "offerName": "b2d59ea3-3f72-407d-a0fc-725fdabc16a3"
+        },
+        {
+            "offerId": 105,
+            "offerName": "da86d868-b24c-49e2-b36c-88db0e04f0f0"
+        },
+        {
+            "offerId": 106,
+            "offerName": "39e322a8-cc9a-44bc-9f7b-baa58620cdb7"
+        },
+        {
+            "offerId": 107,
+            "offerName": "734e9d47-3bcb-48ea-b254-57d90d2bb45c"
+        },
+        {
+            "offerId": 112,
+            "offerName": "kjkjh hj"
+        },
+        {
+            "offerId": 113,
+            "offerName": "BillOffer-123490908"
+        },
+        {
+            "offerId": 119,
+            "offerName": "TestAkilan"
+        },
+        {
+            "offerId": 1,
+            "offerName": "Item disc"
+        },
+        {
+            "offerId": 7,
+            "offerName": "xcd"
+        },
+        {
+            "offerId": 9,
+            "offerName": "Item Disc offer test cks"
+        },
+        {
+            "offerId": 22,
+            "offerName": "tue161"
+        },
+        {
+            "offerId": 33,
+            "offerName": "AKILAN"
+        },
+        {
+            "offerId": 35,
+            "offerName": "mon27"
+        },
+        {
+            "offerId": 39,
+            "offerName": "Akilan12345"
+        },
+        {
+            "offerId": 49,
+            "offerName": "v"
+        },
+        {
+            "offerId": 57,
+            "offerName": "flt"
+        },
+        {
+            "offerId": 80,
+            "offerName": "COFFE"
+        },
+        {
+            "offerId": 82,
+            "offerName": "COFFETEA"
+        },
+        {
+            "offerId": 88,
+            "offerName": "Test0987"
+        },
+        {
+            "offerId": 89,
+            "offerName": "0a66f051-ad25-413f-83c1-845758f18a8d"
+        },
+        {
+            "offerId": 90,
+            "offerName": "78f1ce62-0f6f-4814-88ce-909910262aac"
+        },
+        {
+            "offerId": 94,
+            "offerName": "90764321"
+        },
+        {
+            "offerId": 116,
+            "offerName": "pomngalfestivaloffer"
+        },
+        {
+            "offerId": 118,
+            "offerName": "Tyuiop"
+        },
+        {
+            "offerId": 122,
+            "offerName": "ChristOffre"
+        },
+        {
+            "offerId": 123,
+            "offerName": "lopi"
+        },
+        {
+            "offerId": 124,
+            "offerName": "Item-Free"
+        },
+        {
+            "offerId": 131,
+            "offerName": "TestUOM"
+        },
+        {
+            "offerId": 133,
+            "offerName": "DiwaliOfferCode"
+        }
+    ]
+}</li></ol>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">test3</p>
+            <p class="text-sm">
+              <span>2:39:07 PM</span> / <span>00:00:01:515</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">test3</h5>
+<span class='badge badge-success'>09.04.2024 2:39:07 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:09 PM</span>
+<span class='badge badge-default'>00:00:01:515</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:07 PM</td>
+        <td>
+          <span class='badge white-text green'>test3Has been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:09 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "status": "success",
+    "message": "Success",
+    "data": [
+        {
+            "outletId": 101,
+            "outletName": "ARUN SUPERMARKET",
+            "confirmation": 0,
+            "status": 0,
+            "sendOutlet": 0,
+            "areaName": "NA",
+            "vatAreaName": "CHENNAI",
+            "toolsConfig": "tools38"
+        },
+        {
+            "outletId": 102,
+            "outletName": "DHEVA SUPERMARKET",
+            "confirmation": 0,
+            "status": 0,
+            "sendOutlet": 0,
+            "areaName": "NA",
+            "vatAreaName": "CHENNAI",
+            "toolsConfig": "NA"
+        }
+    ]
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">test4</p>
+            <p class="text-sm">
+              <span>2:39:09 PM</span> / <span>00:00:00:853</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">test4</h5>
+<span class='badge badge-success'>09.04.2024 2:39:09 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:09 PM</span>
+<span class='badge badge-default'>00:00:00:853</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:09 PM</td>
+        <td>
+          <span class='badge white-text green'>test4Has been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:09 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "flatofferitems": [
+        {
+            "itemCode": 1,
+            "itemName": "HAMAAM",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 2,
+            "itemName": "LIFEBOY",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 3,
+            "itemName": "CHOCOLATE ITEM 100",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 4,
+            "itemName": "CHOCOLATE ITEM 101",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 5,
+            "itemName": "CHOCOLATE ITEM 102",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 6,
+            "itemName": "CHOCOLATE ITEM 103",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 7,
+            "itemName": "CHOCOLATE ITEM 104",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 8,
+            "itemName": "CHOCOLATE ITEM 105",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 9,
+            "itemName": "CHOCOLATE ITEM 106",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 10,
+            "itemName": "CHOCOLATE ITEM 107",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 11,
+            "itemName": "CHOCOLATE ITEM 108",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 12,
+            "itemName": "CHOCOLATE ITEM 109",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 13,
+            "itemName": "CHOCOLATE ITEM 110",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 14,
+            "itemName": "CHOCOLATE ITEM 111",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 15,
+            "itemName": "CHOCOLATE ITEM 112",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 16,
+            "itemName": "CHOCOLATE ITEM 113",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 17,
+            "itemName": "CHOCOLATE ITEM 114",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 18,
+            "itemName": "CHOCOLATE ITEM 115",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 19,
+            "itemName": "CHOCOLATE ITEM 116",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 20,
+            "itemName": "CHOCOLATE ITEM 117",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 21,
+            "itemName": "CHOCOLATE ITEM 118",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 22,
+            "itemName": "CHOCOLATE ITEM 119",
+            "alias": "test",
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 23,
+            "itemName": "CHOCOLATE ITEM 120",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 24,
+            "itemName": "CHOCOLATE ITEM 121",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 25,
+            "itemName": "CHOCOLATE ITEM 122",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 26,
+            "itemName": "CHOCOLATE ITEM 123",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 27,
+            "itemName": "CHOCOLATE ITEM 124",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 28,
+            "itemName": "CHOCOLATE ITEM 125",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 29,
+            "itemName": "CHOCOLATE ITEM 126",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 30,
+            "itemName": "CHOCOLATE ITEM 127D",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 31,
+            "itemName": "CHOCOLATE ITEM 128",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 32,
+            "itemName": "CHOCOLATE ITEM 129",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 33,
+            "itemName": "CHOCOLATE ITEM 130",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 34,
+            "itemName": "CHOCOLATE ITEM 131",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 35,
+            "itemName": "CHOCOLATE ITEM 1132",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 36,
+            "itemName": "CHOCOLATE ITEM 133",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 37,
+            "itemName": "CHOCOLATE ITEM 134",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 38,
+            "itemName": "CHOCOLATE ITEM 135",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 39,
+            "itemName": "CHOCOLATE ITEM 136",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 40,
+            "itemName": "CHOCOLATE ITEM 137",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 41,
+            "itemName": "CHOCOLATE ITEM 138",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 42,
+            "itemName": "CHOCOLATE ITEM 139",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 43,
+            "itemName": "CHOCOLATE ITEM 140",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 44,
+            "itemName": "CHOCOLATE ITEM 141",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 45,
+            "itemName": "CHOCOLATE ITEM 142",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 46,
+            "itemName": "CHOCOLATE ITEM 143",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 47,
+            "itemName": "CHOCOLATE ITEM 144",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 48,
+            "itemName": "CHOCOLATE ITEM 145",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 49,
+            "itemName": "CHOCOLATE ITEM 146",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        },
+        {
+            "itemCode": 50,
+            "itemName": "CHOCOLATE ITEM 147",
+            "alias": null,
+            "status": "ACTIVE",
+            "erpRefCode": null
+        }
+    ],
+    "count": 50,
+    "total_records": 198,
+    "current_page": 1,
+    "per_page": 50,
+    "total_pages": 4
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">testingURL</p>
+            <p class="text-sm">
+              <span>2:39:09 PM</span> / <span>00:00:00:719</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testingURL</h5>
+<span class='badge badge-success'>09.04.2024 2:39:09 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:10 PM</span>
+<span class='badge badge-default'>00:00:00:719</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:09 PM</td>
+        <td>
+          <span class='badge white-text green'>testingURLHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:10 PM</td>
+        <td>
+          No Tests Matches
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author="AKILAN"
+          tag="SMOKETESTING"
+          device="">
+          <div class="test-detail">
+            <p class="name">updateOffer</p>
+            <p class="text-sm">
+              <span>2:39:10 PM</span> / <span>00:00:00:558</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">updateOffer</h5>
+<span class='badge badge-success'>09.04.2024 2:39:10 PM</span>
+<span class='badge badge-danger'>09.04.2024 2:39:11 PM</span>
+<span class='badge badge-default'>00:00:00:558</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">AKILAN</span>
+<span class="badge badge-pill badge-default">SMOKETESTING</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>2:39:10 PM</td>
+        <td>
+          <span class='badge white-text green'>updateOfferHas been started its execution</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>2:39:11 PM</td>
+        <td>
+          <ul><li>The Response Body is : :{
+    "status": "success",
+    "message": "Offer Name : srnithi  updated  successfully.",
+    "data": 72
+}</li></ul>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>11</span>
+</span>
+<p class="name">SMOKETESTING</p>
+<p class="duration text-sm">11 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>SMOKETESTING</h4>
+<span status="pass" class='badge log pass-bg'>11 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:38:58 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>fetchCategoryListValues</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>flatOfferFilterDetailsFetch</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:03 PM</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>flatOfferFilterDetailsLoad</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>readingFileFromExtFile</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>saveOff</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>test1</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>test2</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:07 PM</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>test3</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>test4</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>testingURL</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>updateOffer</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="test-wrapper row view author-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Author</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>11</span>
+</span>
+<p class="name">AKILAN</p>
+<p class="duration text-sm">11 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>AKILAN</h4>
+<span status="pass" class='badge log pass-bg'>11 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:38:58 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>fetchCategoryListValues</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>flatOfferFilterDetailsFetch</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:03 PM</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>flatOfferFilterDetailsLoad</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>readingFileFromExtFile</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>saveOff</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>test1</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>test2</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:07 PM</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>test3</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>test4</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>testingURL</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>14:39:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>updateOffer</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Sep 4, 2024 02:38:58 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Sep 4, 2024 02:39:11 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>11</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>11</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='40%'><b>9</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> events failed,
+<b data-tooltip='%'>13</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"fetchCategoryListValues":3.89,"flatOfferFilterDetailsFetch":0.901,"flatOfferFilterDetailsLoad":0.731,"readingFileFromExtFile":0.657,"saveOff":0.743,"test1":0.762,"test2":0.998,"test3":1.515,"test4":0.853,"testingURL":0.719,"updateOffer":0.558
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 author-container">
+<div class="card">
+<div class="card-header"><p>Author</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead>
+<tbody>
+<tr>
+<td>AKILAN</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>SMOKETESTING</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 11,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 9,
+failEvents: 0,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 13
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

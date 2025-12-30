@@ -1,0 +1,28 @@
+{
+    "itemData": [
+        {
+            "itemName": "APPLE",
+            "itemCode": "145",
+            "isMapped": "No",
+            "itemConvData": [
+                {
+                    "slNo": "1",
+                    "baseQty": "12",
+                    "uomCode": "5",
+                    "convQty": "12",
+                    "convUOM": "0",
+                    "convUnit": "1",
+                    "uomPrice": "0",
+                    "uomTypeCode": "1",
+                    "allowedUom": "4",
+                    "isApplicableOnline": "true",
+                    "symbol": "=",
+                    "convType": "UOM",
+                    "divQty": "12"
+                }
+            ]
+        }
+    ],
+    "processtype": "Save",
+    "sender": "ItemConversionService"
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated schema for Root",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "outletId": {
+            "type": "number"
+          },
+          "familyId": {
+            "type": "number"
+          },
+          "familyName": {
+            "type": "string"
+          },
+          "familyType": {
+            "type": "string"
+          },
+          "familyOfferOn": {
+            "type": "string"
+          },
+          "familyOfferSelection": {
+            "type": "string"
+          },
+          "familyStatus": {
+            "type": "number"
+          },
+          "familyRemarks": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "outletId",
+          "familyId",
+          "familyName",
+          "familyType",
+          "familyOfferOn",
+          "familyOfferSelection",
+          "familyStatus",
+          "familyRemarks"
+        ]
+      }
+    }
+  },
+  "required": [
+    "status",
+    "message",
+    "data"
+  ]
+}

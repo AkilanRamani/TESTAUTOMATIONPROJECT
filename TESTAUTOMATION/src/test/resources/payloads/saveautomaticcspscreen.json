@@ -1,0 +1,38 @@
+{
+    "isAutomatic": true,
+    "itemDetails": [
+        {
+            "costPrice": 89,
+            "distCode": "101N407",
+            "distName": "21",
+            "incTax": "Y",
+            "itemCode": 891179490,
+            "itemName": "111111 - 891179412",
+            "mrp": 135,
+            "orderQty": 1,
+            "saletaxPerc": 0,
+            "sellingPrice": 99,
+            "suggestedQty": 1,
+            "supPurType": -1,
+            "surchargePerc": 0,
+            "tax": 0,
+            "taxConfig": "GST",
+            "taxDesc": "0",
+            "uomQty": 1,
+            "selected": true,
+            "supplierList": [
+                {
+                    "costPrice": 0,
+                    "distCode": "101N407",
+                    "distName": "21",
+                    "mrp": 0,
+                    "sellingPrice": 0,
+                    "tax": 0,
+                    "taxDesc": "0"
+                }
+            ]
+        }
+    ],
+    "targetOutletId": 101,
+    "categoryId": 0
+}

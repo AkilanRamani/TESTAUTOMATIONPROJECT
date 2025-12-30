@@ -1,0 +1,46 @@
+{
+    "formulaId": -1,
+    "formulaName": "GSTTAXSLABCREATIONFORPUR",
+    "formulaData": [
+        {
+            "slNo": 1,
+            "caption": "Cash Discount",
+            "addSub": "-",
+            "percentage": 1,
+            "profitPerc": 1,
+            "addToTax": 0,
+            "partOfRate": 0,
+            "mccShowTotal": 1,
+            "mccNo": 3,
+            "rateDeduction": 0,
+            "mccDesc": "DEDUCTIONS",
+            "mccAddSubTag": "CD",
+            "mccPerUnit": 0,
+            "billWise": 1,
+            "ledgerCode": 107,
+            "formulaCalc": "<<AMOUNT>>",
+            "formulaCalcDesc": "<<AMOUNT>>"
+        },
+        {
+            "slNo": 2,
+            "caption": "Tax",
+            "addSub": "+",
+            "percentage": 1,
+            "profitPerc": 1,
+            "addToTax": 1,
+            "partOfRate": 0,
+            "mccShowTotal": 1,
+            "mccNo": 4,
+            "rateDeduction": 0,
+            "mccDesc": "Tax",
+            "mccPerUnit": 0,
+            "billWise": 0,
+            "ledgerCode": 0,
+            "formulaCalc": "<<1>>",
+            "formulaCalcDesc": "<<3>>"
+        }
+    ],
+    "specificDist": false,
+    "taxInclusive": "Y",
+    "catId": 156
+}

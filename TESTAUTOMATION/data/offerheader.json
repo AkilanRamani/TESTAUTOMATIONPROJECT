@@ -1,0 +1,13 @@
+{
+  "applyForEachItem" : 1,
+  "batchWiseOffer" : 0,
+  "blockReturn" : 0,
+  "isParent" : null,
+  "itemUOMWise" : 0,
+  "maxQuantity" : 0,
+  "offerFamilyId" : 5,
+  "offerName" : "AKILAnakilam",
+  "offerSpan" : 1,
+  "offeronmrp" : 0,
+  "smsDesc" : ""
+}

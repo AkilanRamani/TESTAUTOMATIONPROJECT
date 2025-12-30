@@ -1,0 +1,50 @@
+Aug 24, 2024 2:43:11 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Starting the REST Assured POST request
+Aug 24, 2024 2:43:28 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:43:28 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Sending POST request to: http://10.63.39.201:8181/RayMedi_HQ/rest/trans/priceupdate/get/cs-items
+Aug 24, 2024 2:43:28 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Request Body: {
+    "sender": "0",
+    "type": "S",
+    "base": "0",
+    "hstock": "0",
+    "catCode": "",
+    "catName": "",
+    "catValue": "",
+    "selectedOutlet": "101",
+    "selectedAreas": "",
+    "sendOutlet": "0",
+    "deliveryDate": "15/08/2024 3:22 PM",
+    "basedOn": "0",
+    "spgroupCode": "",
+    "spgroup": "",
+    "childItems": "0",
+    "conform": "0",
+    "parentItemList": [],
+    "changeSellingListItem": [
+        {
+            "itemCode": "3",
+            "itemName": "CHOCOLATE ITEM 100",
+            "oldMRP": "400",
+            "newMRP": 400,
+            "oldSP": "380",
+            "newSP": 400,
+            "compId": "",
+            "purchasePrice": "200",
+            "batchNum": "NA",
+            "eanCode": "",
+            "newMinSP": "0",
+            "newMinSPCC": "0",
+            "additionalAmt": "",
+            "changeId": "0",
+            "subValueMRP": 0,
+            "subValueSP": 0
+        }
+    ]
+}
+Aug 24, 2024 2:43:28 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Response Status Code: 200
+Aug 24, 2024 2:43:28 PM JDBCAutomation.LoggerSetup configureLoggerForAPI
+INFO: Response Body: {"status":"success"}
